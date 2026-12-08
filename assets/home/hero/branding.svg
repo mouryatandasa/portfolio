@@ -1,0 +1,5 @@
+<svg width="124" height="42" viewBox="0 0 124 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.65" y="0.65" width="102" height="30.7" rx="15.35" fill="#6CC7F4" stroke="white" stroke-width="1.3"/>
+<path d="M118.5 39.6C118.2 39.7 117.9 39.7 117.6 39.6L101.5 35.3C101.2 35.2 100.9 35 100.7 34.8C100.5 34.6 100.4 34.3 100.3 34C100.2 33.7 100.3 33.3 100.4 33C100.5 32.8 100.7 32.5 100.9 32.4L101 32.3L106.8 28.7C106.9 28.6 107 28.6 107 28.5L108.7 21.9C108.8 21.6 108.9 21.3 109.2 21.1C109.4 20.9 109.7 20.7 110 20.7C110.3 20.6 110.6 20.7 110.9 20.8C111.2 20.9 111.5 21.2 111.7 21.5L120.2 37.2C120.4 37.5 120.5 37.8 120.5 38.1C120.4 38.4 120.3 38.7 120.1 39C119.9 39.3 119.7 39.5 118.5 39.6Z" fill="#6CC7F4" stroke="white" stroke-width="1.3"/>
+<text x="51" y="21" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="12" fill="white">GenAI &amp; RAG</text>
+</svg>

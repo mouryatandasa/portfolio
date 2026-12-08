@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 560" preserveAspectRatio="none" fill="none">
+
+  <!-- Pair 1 (unchanged) -->
+  <line x1="155" y1="0" x2="155" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+  <line x1="193.5" y1="0" x2="193.5" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+
+  <!-- Pair 2 (adjusted) -->
+  <line x1="481" y1="0" x2="481" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+  <line x1="519" y1="0" x2="519" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+
+  <!-- Pair 3 (adjusted) -->
+  <line x1="808" y1="0" x2="808" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+  <line x1="846" y1="0" x2="846" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+
+  <!-- Pair 4 (unchanged) -->
+  <line x1="1135" y1="0" x2="1135" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+  <line x1="1173.5" y1="0" x2="1173.5" y2="560" stroke="#E3E3E3" stroke-width="1"/>
+
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="100%">
+  <defs>
+    <linearGradient id="plant-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08110c"/>
+      <stop offset="50%" stop-color="#0d1c14"/>
+      <stop offset="100%" stop-color="#050a07"/>
+    </linearGradient>
+    <linearGradient id="green-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14281c" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0c1710" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="plant-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#183323" />
+    </pattern>
+    <filter id="green-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="520" rx="16" fill="url(#plant-bg)"/>
+  <rect width="800" height="520" rx="16" fill="url(#plant-dots)" opacity="0.6"/>
+  <rect width="800" height="520" rx="16" fill="none" stroke="#1c3d2a" stroke-width="2"/>
+
+  <!-- Window Header -->
+  <rect x="0" y="0" width="800" height="48" rx="16" fill="#0b1710"/>
+  <rect x="0" y="46" width="800" height="2" fill="#162b1e"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="96" y="29" fill="#7ba88a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', monospace" font-size="13" font-weight="500">plant-pathology-cnn // tf-keras-inference.py</text>
+  <rect x="626" y="14" width="150" height="22" rx="11" fill="#0d2b1a" stroke="#10b981" stroke-width="1"/>
+  <circle cx="640" cy="25" r="4" fill="#10b981" filter="url(#green-glow)"/>
+  <text x="652" y="29" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', monospace" font-size="11" font-weight="600">MODEL: TENSORFLOW</text>
+
+  <!-- Main Architecture Grid -->
+
+  <!-- Left: Input Leaf Inspection Canvas -->
+  <g transform="translate(36, 74)">
+    <rect width="260" height="276" rx="12" fill="url(#green-card)" stroke="#234a33" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#34d399" font-family="monospace" font-size="10" font-weight="700">INPUT TENSOR (256x256x3)</text>
+    
+    <!-- Stylized Leaf Vector with Pathology Bounding Box -->
+    <rect x="24" y="44" width="212" height="170" rx="8" fill="#08140c" stroke="#1a3b27" stroke-width="1"/>
+    <!-- Leaf shape -->
+    <path d="M 130 60 C 180 80 200 130 180 180 C 160 200 130 200 110 180 C 80 150 90 90 130 60 Z" fill="#133d22" stroke="#22c55e" stroke-width="1.5"/>
+    <path d="M 130 60 Q 140 120 145 195" fill="none" stroke="#34d399" stroke-width="1.5"/>
+    
+    <!-- Target Bounding Box (Infection lesion) -->
+    <rect x="135" y="105" width="46" height="42" rx="4" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="120" y="162" fill="#ef4444" font-family="monospace" font-size="9" font-weight="700">Early Blight Lesion</text>
+
+    <!-- Preprocessing Info -->
+    <text x="24" y="234" fill="#a7f3d0" font-family="monospace" font-size="11">Normalization: [0, 1] Rescaled</text>
+    <text x="24" y="250" fill="#7ba88a" font-family="-apple-system, sans-serif" font-size="11">Data Aug: Zoom, Flips, Rotations</text>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M 306 210 L 340 210" stroke="#10b981" stroke-width="2"/>
+  <polygon points="340,206 348,210 340,214" fill="#10b981"/>
+
+  <!-- Right: CNN Feature Extractor & Predictions -->
+  <g transform="translate(352, 74)">
+    <rect width="412" height="276" rx="12" fill="url(#green-card)" stroke="#234a33" stroke-width="1.5"/>
+    <text x="20" y="26" fill="#34d399" font-family="monospace" font-size="10" font-weight="700">CONVOLUTIONAL NEURAL NETWORK</text>
+
+    <!-- CNN Layer Pipeline Pills -->
+    <g transform="translate(20, 42)">
+      <rect width="118" height="24" rx="6" fill="#1b3b27" stroke="#34d399" stroke-width="1"/>
+      <text x="10" y="16" fill="#ffffff" font-family="monospace" font-size="10">Conv2D 32 (3x3)</text>
+      
+      <rect x="128" y="0" width="118" height="24" rx="6" fill="#1b3b27" stroke="#34d399" stroke-width="1"/>
+      <text x="138" y="16" fill="#ffffff" font-family="monospace" font-size="10">BatchNorm + ReLU</text>
+      
+      <rect x="256" y="0" width="114" height="24" rx="6" fill="#1b3b27" stroke="#34d399" stroke-width="1"/>
+      <text x="268" y="16" fill="#ffffff" font-family="monospace" font-size="10">MaxPool2D (2x2)</text>
+    </g>
+
+    <!-- Prediction Outcome Card -->
+    <g transform="translate(20, 84)">
+      <rect width="372" height="174" rx="8" fill="#09170e" stroke="#1f422b" stroke-width="1"/>
+      <text x="16" y="24" fill="#a7f3d0" font-family="monospace" font-size="11" font-weight="700">CLASSIFICATION PROBABILITIES</text>
+      
+      <!-- Early Blight Bar -->
+      <text x="16" y="50" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">Potato Early Blight</text>
+      <text x="314" y="50" fill="#10b981" font-family="monospace" font-size="12" font-weight="700">98.4%</text>
+      <rect x="16" y="58" width="340" height="8" rx="4" fill="#193321"/>
+      <rect x="16" y="58" width="334" height="8" rx="4" fill="#10b981"/>
+
+      <!-- Late Blight Bar -->
+      <text x="16" y="88" fill="#9db8a5" font-family="-apple-system, sans-serif" font-size="11">Potato Late Blight</text>
+      <text x="326" y="88" fill="#7ba88a" font-family="monospace" font-size="11">1.2%</text>
+      <rect x="16" y="94" width="340" height="6" rx="3" fill="#193321"/>
+      <rect x="16" y="94" width="8" height="6" rx="3" fill="#6b7280"/>
+
+      <!-- Healthy Bar -->
+      <text x="16" y="118" fill="#9db8a5" font-family="-apple-system, sans-serif" font-size="11">Healthy Plant Leaf</text>
+      <text x="326" y="118" fill="#7ba88a" font-family="monospace" font-size="11">0.4%</text>
+      <rect x="16" y="124" width="340" height="6" rx="3" fill="#193321"/>
+      <rect x="16" y="124" width="4" height="6" rx="3" fill="#6b7280"/>
+
+      <!-- Actionable Advice -->
+      <rect x="16" y="140" width="340" height="24" rx="6" fill="#1e180d" stroke="#f59e0b" stroke-width="1"/>
+      <text x="24" y="156" fill="#fbbf24" font-family="monospace" font-size="10">Action: Apply Mancozeb / Chlorothalonil early</text>
+    </g>
+  </g>
+
+  <!-- Bottom Analytics Bar -->
+  <rect x="36" y="378" width="728" height="114" rx="12" fill="#0b1710" stroke="#1c3d2a" stroke-width="1.5"/>
+
+  <g transform="translate(60, 400)">
+    <text x="0" y="16" fill="#7ba88a" font-family="monospace" font-size="11">TEST SET ACCURACY</text>
+    <text x="0" y="48" fill="#10b981" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">98.4%</text>
+    <text x="0" y="72" fill="#34d399" font-family="monospace" font-size="11">PlantVillage Benchmark</text>
+  </g>
+
+  <line x1="250" y1="396" x2="250" y2="474" stroke="#162b1e" stroke-width="1"/>
+
+  <g transform="translate(280, 400)">
+    <text x="0" y="16" fill="#7ba88a" font-family="monospace" font-size="11">F1 CLASSIFICATION SCORE</text>
+    <text x="0" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">97.8%</text>
+    <text x="0" y="72" fill="#7ba88a" font-family="monospace" font-size="11">Weighted macro-average</text>
+  </g>
+
+  <line x1="470" y1="396" x2="470" y2="474" stroke="#162b1e" stroke-width="1"/>
+
+  <g transform="translate(500, 400)">
+    <text x="0" y="16" fill="#7ba88a" font-family="monospace" font-size="11">INFERENCE LATENCY</text>
+    <text x="0" y="48" fill="#34d399" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">&lt; 120ms</text>
+    <text x="0" y="72" fill="#7ba88a" font-family="monospace" font-size="11">FastAPI async endpoint</text>
+  </g>
+</svg>

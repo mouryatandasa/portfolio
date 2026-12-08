@@ -1,0 +1,123 @@
+<svg width="1750" height="32" viewBox="0 0 1750 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .skill-text {
+      font-family: 'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #A0A0A0;
+      letter-spacing: 0.3px;
+    }
+  </style>
+  <g opacity="0.85">
+    <!-- 1. LangChain -->
+    <g transform="translate(20, 6)">
+      <circle cx="10" cy="10" r="9" fill="#3A3A3A" stroke="#707070" stroke-width="1"/>
+      <path d="M6 10C6 7.8 7.8 6 10 6C11.1 6 12.1 6.5 12.8 7.2L11.5 8.5C11.1 8.2 10.6 8 10 8C8.9 8 8 8.9 8 10C8 11.1 8.9 12 10 12C10.6 12 11.1 11.8 11.5 11.5L12.8 12.8C12.1 13.5 11.1 14 10 14C7.8 14 6 12.2 6 10Z" fill="#D0D0D0"/>
+      <circle cx="14" cy="7" r="1.5" fill="#EEEEEE"/>
+      <circle cx="14" cy="13" r="1.5" fill="#888888"/>
+    </g>
+    <text x="46" y="20.5" class="skill-text">LangChain</text>
+
+    <!-- 2. LangGraph -->
+    <g transform="translate(160, 6)">
+      <circle cx="4" cy="10" r="2.5" fill="#8A8A8A"/>
+      <circle cx="16" cy="5" r="2.5" fill="#AAAAAA"/>
+      <circle cx="16" cy="15" r="2.5" fill="#D0D0D0"/>
+      <circle cx="10" cy="10" r="2" fill="#FFFFFF"/>
+      <path d="M6 9.2L8.5 9.7M6 10.8L8.5 10.3M11.8 9L14 6M11.8 11L14 14" stroke="#777777" stroke-width="1.2"/>
+    </g>
+    <text x="185" y="20.5" class="skill-text">LangGraph</text>
+
+    <!-- 3. Self-Healing RAG -->
+    <g transform="translate(300, 6)">
+      <rect x="2" y="2" width="12" height="15" rx="2" fill="#424242" stroke="#707070" stroke-width="1"/>
+      <path d="M5 6H11M5 9H9M5 12H10" stroke="#CCCCCC" stroke-width="1.1" stroke-linecap="round"/>
+      <circle cx="14.5" cy="13.5" r="4" fill="#2C2C2C" stroke="#A0A0A0" stroke-width="1.2"/>
+      <path d="M12.5 13.5H16.5M14.5 11.5V15.5" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <text x="325" y="20.5" class="skill-text">Self-Healing RAG</text>
+
+    <!-- 4. ChromaDB -->
+    <g transform="translate(485, 6)">
+      <circle cx="6" cy="7" r="3.5" fill="#909090"/>
+      <circle cx="14" cy="7" r="3.5" fill="#707070"/>
+      <circle cx="10" cy="14" r="4" fill="#C5C5C5"/>
+    </g>
+    <text x="509" y="20.5" class="skill-text">ChromaDB</text>
+
+    <!-- 5. FAISS -->
+    <g transform="translate(625, 6)">
+      <rect x="1" y="2" width="18" height="16" rx="3" fill="#3D3D3D" stroke="#686868" stroke-width="1"/>
+      <circle cx="6" cy="6.5" r="1.5" fill="#FFFFFF"/>
+      <circle cx="14" cy="6.5" r="1.5" fill="#888888"/>
+      <circle cx="10" cy="10" r="1.5" fill="#B0B0B0"/>
+      <circle cx="6" cy="13.5" r="1.5" fill="#888888"/>
+      <circle cx="14" cy="13.5" r="1.5" fill="#FFFFFF"/>
+      <path d="M6 6.5L10 10L14 6.5M6 13.5L10 10L14 13.5" stroke="#666666" stroke-width="0.8"/>
+    </g>
+    <text x="650" y="20.5" class="skill-text">FAISS</text>
+
+    <!-- 6. TensorFlow -->
+    <g transform="translate(740, 6)">
+      <path d="M10 1L2 5.5L10 10L18 5.5L10 1Z" fill="#8A8A8A"/>
+      <path d="M2 7.5L10 12V19L2 14.5V7.5Z" fill="#686868"/>
+      <path d="M18 7.5L10 12V19L18 14.5V7.5Z" fill="#ABABAB"/>
+      <path d="M10 3V17" stroke="#333333" stroke-width="1.2"/>
+    </g>
+    <text x="765" y="20.5" class="skill-text">TensorFlow</text>
+
+    <!-- 7. LLMs & GenAI -->
+    <g transform="translate(890, 6)">
+      <path d="M10 1L11.8 6.5L17.5 7.5L13.2 11.2L14.6 17L10 13.8L5.4 17L6.8 11.2L2.5 7.5L8.2 6.5L10 1Z" fill="#AAAAAA" stroke="#707070" stroke-width="0.8"/>
+      <circle cx="10" cy="9.5" r="2" fill="#FFFFFF"/>
+    </g>
+    <text x="914" y="20.5" class="skill-text">LLMs &amp; GenAI</text>
+
+    <!-- 8. Hugging Face -->
+    <g transform="translate(1055, 6)">
+      <circle cx="10" cy="10" r="9" fill="#3D3D3D" stroke="#757575" stroke-width="1"/>
+      <circle cx="7" cy="8.5" r="1.2" fill="#FFFFFF"/>
+      <circle cx="13" cy="8.5" r="1.2" fill="#FFFFFF"/>
+      <path d="M6.5 12.5C7.5 14.2 12.5 14.2 13.5 12.5" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M4 10C3.5 11 3.5 12 4.5 13M16 10C16.5 11 16.5 12 15.5 13" stroke="#909090" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <text x="1080" y="20.5" class="skill-text">Hugging Face</text>
+
+    <!-- 9. Ollama -->
+    <g transform="translate(1210, 6)">
+      <circle cx="10" cy="10" r="9" fill="#444444" stroke="#777777" stroke-width="1"/>
+      <ellipse cx="10" cy="11.5" rx="5" ry="4.5" fill="#757575"/>
+      <circle cx="8" cy="9" r="1.2" fill="#FFFFFF"/>
+      <circle cx="12" cy="9" r="1.2" fill="#FFFFFF"/>
+      <path d="M8.5 13C9.2 13.5 10.8 13.5 11.5 13" stroke="#EEEEEE" stroke-width="1" stroke-linecap="round"/>
+      <path d="M7 6L7.5 4M13 6L12.5 4" stroke="#A5A5A5" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <text x="1235" y="20.5" class="skill-text">Ollama</text>
+
+    <!-- 10. PyTorch -->
+    <g transform="translate(1335, 6)">
+      <circle cx="14" cy="5" r="1.5" fill="#D0D0D0"/>
+      <path d="M12 4C9 4 6.5 6 6.5 9C6.5 10.8 7.5 12.4 9 13.2L11 11.5C10 11 9.5 10.2 9.5 9C9.5 7.5 10.8 6.5 12 6.5V4Z" fill="#909090"/>
+      <path d="M12.5 7L9.5 14L14 12L12.5 7Z" fill="#BDBDBD"/>
+    </g>
+    <text x="1358" y="20.5" class="skill-text">PyTorch</text>
+
+    <!-- 11. Vector DBs -->
+    <g transform="translate(1460, 6)">
+      <path d="M2 17L10 12L18 17M10 12V2" stroke="#888888" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="10" cy="2" r="2" fill="#FFFFFF"/>
+      <circle cx="2" cy="17" r="2" fill="#AAAAAA"/>
+      <circle cx="18" cy="17" r="2" fill="#AAAAAA"/>
+      <circle cx="10" cy="12" r="1.5" fill="#707070"/>
+    </g>
+    <text x="1485" y="20.5" class="skill-text">Vector DBs</text>
+
+    <!-- 12. Scikit-Learn -->
+    <g transform="translate(1605, 6)">
+      <circle cx="6.5" cy="8" r="4.5" fill="#888888"/>
+      <circle cx="13.5" cy="12" r="4.5" fill="#B0B0B0"/>
+      <circle cx="10" cy="10" r="2" fill="#EEEEEE"/>
+    </g>
+    <text x="1630" y="20.5" class="skill-text">Scikit-Learn</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dsa-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140f07"/>
+      <stop offset="50%" stop-color="#1c160c"/>
+      <stop offset="100%" stop-color="#0a0804"/>
+    </linearGradient>
+    <linearGradient id="dsa-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2214" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#191309" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="dsa-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3a2e1c" />
+    </pattern>
+  </defs>
+
+  <rect width="800" height="520" rx="16" fill="url(#dsa-bg)"/>
+  <rect width="800" height="520" rx="16" fill="url(#dsa-dots)" opacity="0.6"/>
+  <rect width="800" height="520" rx="16" fill="none" stroke="#3d2e18" stroke-width="2"/>
+
+  <!-- Window Header -->
+  <rect x="0" y="0" width="800" height="48" rx="16" fill="#1f180c"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="96" y="29" fill="#c4aa82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', monospace" font-size="13" font-weight="500">leetcode.com/u/mourya_tandasa // dsa-solutions</text>
+  <rect x="626" y="14" width="150" height="22" rx="11" fill="#422906" stroke="#f59e0b" stroke-width="1"/>
+  <text x="644" y="29" fill="#fde68a" font-family="monospace" font-size="11" font-weight="600">250+ PROBLEMS SOLVED</text>
+
+  <!-- Problem Solving Breakdown Grid -->
+  <g transform="translate(36, 76)">
+    <rect width="728" height="274" rx="12" fill="url(#dsa-card)" stroke="#523e20" stroke-width="1.5"/>
+    <text x="24" y="32" fill="#fbbf24" font-family="monospace" font-size="11" font-weight="700">CORE ALGORITHMIC COMPETENCIES &amp; PATTERNS</text>
+
+    <!-- 4 Pattern Cards -->
+    <g transform="translate(24, 52)">
+      <rect width="154" height="194" rx="8" fill="#140f08" stroke="#3b2b16" stroke-width="1"/>
+      <text x="14" y="24" fill="#f59e0b" font-family="monospace" font-size="10" font-weight="700">DYNAMIC PROG.</text>
+      <text x="14" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">65+ Solved</text>
+      <text x="14" y="70" fill="#a89274" font-family="-apple-system, sans-serif" font-size="11">Knapsack, Memoization, Grid Paths, Subsequences</text>
+      <rect x="14" y="156" width="126" height="6" rx="3" fill="#2d2010"/>
+      <rect x="14" y="156" width="118" height="6" rx="3" fill="#f59e0b"/>
+    </g>
+
+    <g transform="translate(196, 52)">
+      <rect width="154" height="194" rx="8" fill="#140f08" stroke="#3b2b16" stroke-width="1"/>
+      <text x="14" y="24" fill="#10b981" font-family="monospace" font-size="10" font-weight="700">GRAPH &amp; TREES</text>
+      <text x="14" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">75+ Solved</text>
+      <text x="14" y="70" fill="#a89274" font-family="-apple-system, sans-serif" font-size="11">BFS/DFS, Topological Sort, Dijkstra, Trie, BST</text>
+      <rect x="14" y="156" width="126" height="6" rx="3" fill="#2d2010"/>
+      <rect x="14" y="156" width="122" height="6" rx="3" fill="#10b981"/>
+    </g>
+
+    <g transform="translate(368, 52)">
+      <rect width="154" height="194" rx="8" fill="#140f08" stroke="#3b2b16" stroke-width="1"/>
+      <text x="14" y="24" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="700">ARRAYS &amp; HASHING</text>
+      <text x="14" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">80+ Solved</text>
+      <text x="14" y="70" fill="#a89274" font-family="-apple-system, sans-serif" font-size="11">Two Pointers, Sliding Window, Prefix Sums</text>
+      <rect x="14" y="156" width="126" height="6" rx="3" fill="#2d2010"/>
+      <rect x="14" y="156" width="126" height="6" rx="3" fill="#38bdf8"/>
+    </g>
+
+    <g transform="translate(540, 52)">
+      <rect width="154" height="194" rx="8" fill="#140f08" stroke="#3b2b16" stroke-width="1"/>
+      <text x="14" y="24" fill="#c084fc" font-family="monospace" font-size="10" font-weight="700">HEAPS &amp; GREEDY</text>
+      <text x="14" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">30+ Solved</text>
+      <text x="14" y="70" fill="#a89274" font-family="-apple-system, sans-serif" font-size="11">Priority Queues, Interval Scheduling, Top-K</text>
+      <rect x="14" y="156" width="126" height="6" rx="3" fill="#2d2010"/>
+      <rect x="14" y="156" width="105" height="6" rx="3" fill="#c084fc"/>
+    </g>
+  </g>
+
+  <!-- Bottom Analytics Bar -->
+  <rect x="36" y="378" width="728" height="114" rx="12" fill="#1f180c" stroke="#3d2e18" stroke-width="1.5"/>
+  <g transform="translate(60, 400)">
+    <text x="0" y="16" fill="#c4aa82" font-family="monospace" font-size="11">TOTAL PROBLEMS</text>
+    <text x="0" y="48" fill="#fbbf24" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">250+</text>
+    <text x="0" y="72" fill="#22c55e" font-family="monospace" font-size="11">LeetCode &amp; Codolio</text>
+  </g>
+  <line x1="250" y1="396" x2="250" y2="474" stroke="#3d2e18" stroke-width="1"/>
+  <g transform="translate(280, 400)">
+    <text x="0" y="16" fill="#c4aa82" font-family="monospace" font-size="11">CORE LANGUAGE</text>
+    <text x="0" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">Python 3</text>
+    <text x="0" y="72" fill="#c4aa82" font-family="monospace" font-size="11">Optimal Time &amp; Space (O(N), O(1))</text>
+  </g>
+  <line x1="470" y1="396" x2="470" y2="474" stroke="#3d2e18" stroke-width="1"/>
+  <g transform="translate(500, 400)">
+    <text x="0" y="16" fill="#c4aa82" font-family="monospace" font-size="11">PROFILES</text>
+    <text x="0" y="48" fill="#f59e0b" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">Verified</text>
+    <text x="0" y="72" fill="#c4aa82" font-family="monospace" font-size="11">leetcode.com/u/mourya_tandasa</text>
+  </g>
+</svg>

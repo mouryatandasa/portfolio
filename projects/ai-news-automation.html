@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../assets/shared/me.jpeg" type="image/jpeg">
+    <title>AI News Automation — Mourya Tandasa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/project.css">
+    <style>
+        .container {
+            width: min(1080px, 94vw);
+            margin: 0 auto;
+        }
+        .header-row-1 {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 32px;
+            align-items: start;
+            margin-top: 40px;
+            margin-bottom: 28px;
+        }
+        .arch-card {
+            background: #161616;
+            border: 1px solid #2a2a2a;
+            border-radius: 14px;
+            padding: 32px;
+            color: #d8d8d8;
+            margin: 24px 0;
+        }
+        .arch-card h3 {
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+        .arch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .arch-item {
+            background: #202020;
+            border: 1px solid #333333;
+            border-radius: 10px;
+            padding: 18px;
+        }
+        .arch-item h4 {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .arch-item p {
+            color: #a0a0a0;
+            font-size: 0.88rem;
+            line-height: 1.5;
+            margin: 0;
+        }
+        .overview-body p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #3a3a3a;
+            margin-bottom: 16px;
+        }
+        .project-hero-media {
+            margin: 36px 0 44px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0f141a;
+            border: 1px solid #222d3d;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-hero-media img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px 16px 0 0;
+        }
+        .project-hero-media:hover {
+            box-shadow: 0 20px 50px rgba(34, 197, 94, 0.18);
+        }
+        .hero-media-caption {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 22px;
+            background: #111720;
+            border-top: 1px solid #1c2636;
+            font-size: 0.86rem;
+            color: #94a3b8;
+        }
+        .hero-media-caption .caption-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #f1f5f9;
+            font-weight: 500;
+        }
+        .hero-media-caption .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #22c55e;
+            box-shadow: 0 0 8px #22c55e;
+        }
+        .hero-media-caption .caption-meta {
+            color: #64748b;
+            font-family: monospace;
+            font-size: 0.82rem;
+        }
+        @media (max-width: 640px) {
+            .header-row-1 {
+                grid-template-columns: 1fr;
+            }
+            .hero-media-caption {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container">
+    <div class="project-topbar">
+        <div class="topbar-left">
+            <div class="circle" aria-hidden="false" role="button" tabindex="0" title="Back" onclick="location.href='../projects.html'">
+                <i class="ri-arrow-left-line arrow" aria-hidden="true"></i>
+            </div>
+            <a href="../projects.html" class="project-text">All Projects</a>
+        </div>
+        <div class="top-right-actions">
+            <a class="top-tag" href="https://github.com/mouryatandasa" target="_blank" rel="noopener noreferrer">
+                <i class="ri-github-fill"></i> GitHub Profile
+            </a>
+            <a class="top-tag" href="https://www.linkedin.com/in/mouryaaa/" target="_blank" rel="noopener noreferrer">
+                <i class="ri-linkedin-fill"></i> Connect on LinkedIn
+            </a>
+        </div>
+    </div>
+
+    <!-- Row 1: Title & Tags -->
+    <div class="header-row-1">
+        <div class="header-title">AI News Automation:<br>Automated Daily Digest via n8n &amp; Groq LLaMA 3</div>
+        <div class="header-tags">
+            <span>n8n Workflow</span>
+            <span>Groq API</span>
+            <span>LLaMA 3 (8B)</span>
+            <span>Google News RSS</span>
+            <span>Gmail API</span>
+            <span>Email Automation</span>
+        </div>
+    </div>
+
+    <!-- Project Meta Bar -->
+    <div class="proj-meta-card">
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Domain</div>
+            <div class="proj-meta-value">AI Automation &amp; Workflow Orchestration</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Orchestration Engine</div>
+            <div class="proj-meta-value">n8n Node Automation Platform</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">LLM Inference Engine</div>
+            <div class="proj-meta-value">Groq Cloud (llama3-8b-8192)</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Automated Dispatch</div>
+            <div class="proj-meta-value">Gmail OAuth2 Integration</div>
+        </div>
+    </div>
+
+    <!-- Workflow Canvas Screenshot Section -->
+    <div class="project-hero-media">
+        <img src="../assets/projects/ai-news-automation/workflow-canvas.png" alt="AI News Automation n8n Workflow Canvas" loading="eager" width="1024" height="512">
+        <div class="hero-media-caption">
+            <span class="caption-tag"><span class="dot"></span> Published &amp; Active Production Workflow</span>
+            <span class="caption-meta">Daily Trigger ➔ AI RSS ➔ Build Prompt ➔ Groq Summary ➔ Send Gmail</span>
+        </div>
+    </div>
+
+    <!-- Architectural Overview -->
+    <div class="overview-indent" style="margin-top: 36px;">
+        <h2 class="overview-title">System Architecture &amp; Workflow Overview</h2>
+        <div class="overview-body">
+            <p>
+                In the fast-moving Artificial Intelligence ecosystem, staying on top of daily developments requires sifting through hundreds of raw headlines, articles, and research papers across dozens of sources every day.
+            </p>
+            <p>
+                <strong>AI News Automation</strong> is an autonomous, end-to-end intelligence delivery pipeline designed and orchestrated in <strong>n8n</strong>. It continuously aggregates breaking AI headlines via RSS feeds, dynamically crafts contextual summarization prompts, leverages <strong>Groq's LPU inference engine</strong> running <code>llama3-8b-8192</code> for sub-second summarization, and delivers a curated 5-bullet executive digest directly to the subscriber's Gmail inbox every morning at 9:00 AM.
+            </p>
+        </div>
+
+        <div class="arch-card">
+            <h3>Five-Stage Automation Pipeline</h3>
+            <div class="arch-grid">
+                <div class="arch-item">
+                    <h4>1. Scheduled Cron Trigger</h4>
+                    <p>Fires automatically on a daily schedule at 09:00 AM UTC (<code>0 9 * * *</code>), initiating the data pipeline without any human intervention.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>2. Real-Time RSS Ingestion</h4>
+                    <p>Fetches real-time feeds from Google News AI RSS (<code>news.google.com/rss/search?q=AI</code>), capturing over 100+ raw news articles per cycle.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>3. Code Prompt Engineering</h4>
+                    <p>Custom JavaScript node parses, filters, deduplicates, and extracts the top 10 relevant news items into an optimized analytical prompt structure.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>4. Groq Ultra-Fast Inference</h4>
+                    <p>Invokes Groq's high-speed API with <code>llama3-8b-8192</code>, synthesizing diverse stories into 5 high-impact, actionable bullet points in under 800ms.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>5. Automated Gmail Dispatch</h4>
+                    <p>Constructs and sends a clean, responsive "🚀 AI Daily Digest" email directly to designated recipients via integrated Gmail API credentials.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="overview-title" style="margin-top: 36px;">Key Technical Highlights</h2>
+        <div class="overview-body">
+            <p>
+                • <strong>Sub-Second AI Inference</strong>: Utilizing Groq LPUs instead of traditional GPU cloud endpoints reduced summarization latency from ~8 seconds to under <strong>750ms</strong>.
+            </p>
+            <p>
+                • <strong>Zero Maintenance Reliability</strong>: Visual error handling, automatic retry mechanisms, and OAuth token refreshes ensure uninterrupted daily delivery.
+            </p>
+            <p>
+                • <strong>Scalable Template Architecture</strong>: Packaged as a clean, modular <code>newsflow.json</code> definition ready for multi-topic distribution (Crypto, Biotech, Tech Policy).
+            </p>
+        </div>
+    </div>
+
+    <nav id="project-nav" data-slug="ai-news-automation"></nav>
+</main>
+<footer id="app-footer" class="app-footer"></footer>
+<script src="../js/shared/layout.js"></script>
+<script src="../js/shared/project-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="../js/shared/slide-buttons.js"></script>
+<script src="../js/shared/footer-reveal.js"></script>
+<script src="../js/project.js"></script>
+</body>
+</html>

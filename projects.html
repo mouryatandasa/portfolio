@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Projects — Mourya Tandasa</title>
+    <link rel="icon" href="assets/shared/me.jpeg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="all-projects-page">
+<div class="cursor-follower">
+    <div class="cursor-circle"></div>
+    <span>VIEW</span>
+</div>
+<header id="app-header"></header>
+
+<main class="container">
+    <section id="projects" style="margin-bottom: 40px;">
+        <div>
+            <div class="projects-header">
+                <h2 class="projects-title">A Collection of Every Project<br class="br-mobile"> I've<br class="br-desktop"> Engineered, <span class="title-muted">Built<br class="br-mobile"> &amp; Deployed</span></h2>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="ri-grid-fill"></i>
+                        <span>All</span>
+                    </button>
+                    <button class="filter-btn" data-filter="rag-ai">
+                        <i class="ri-brain-line"></i>
+                        <span>RAG &amp; GenAI</span>
+                    </button>
+                    <button class="filter-btn" data-filter="backend">
+                        <i class="ri-server-line"></i>
+                        <span>Backend &amp; APIs</span>
+                    </button>
+                    <button class="filter-btn" data-filter="ml-dl">
+                        <i class="ri-cpu-line"></i>
+                        <span>ML &amp; Deep Learning</span>
+                    </button>
+                    <button class="filter-btn" data-filter="ai-automation">
+                        <i class="ri-flow-chart"></i>
+                        <span>AI Automation</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="projects" id="projectsGrid">
+
+                <!-- 1. Self-Healing RAG -->
+                <a href="projects/self-healing-rag.html" class="card-link" data-category="rag-ai backend">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/blood-pressure-app.webp');">
+                            <img src="assets/projects/cards/self-healing-rag.svg" alt="Self-Healing RAG System" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">Self-Healing RAG System with Automated Validation</div>
+                            <div class="card-desc">Advanced enterprise RAG architecture featuring automated hallucination detection, dynamic query reformulation, self-correcting validation loops, and hybrid vector retrieval.</div>
+                            <div class="card-tags">
+                                <span>RAG</span>
+                                <span>LangChain</span>
+                                <span>FastAPI</span>
+                                <span>ChromaDB</span>
+                                <span>RAGAS</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 2. Brohud AI Customer Support -->
+                <a href="projects/brohud-customer-support.html" class="card-link" data-category="rag-ai backend">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/influencer-malawi-app.webp');">
+                            <img src="assets/projects/cards/brohud-ai-support.svg" alt="Brohud AI Customer Support" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">Brohud AI — Intelligent Customer Support Platform</div>
+                            <div class="card-desc">Autonomous multi-agent customer support system orchestrating automated intent classification, knowledge base vector lookup, smart ticket resolution, and live agent escalation.</div>
+                            <div class="card-tags">
+                                <span>FastAPI</span>
+                                <span>LLMs</span>
+                                <span>Multi-Agent</span>
+                                <span>PostgreSQL</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 3. Plant Disease Classifier -->
+                <a href="projects/plant-disease-classifier.html" class="card-link" data-category="ml-dl backend">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/movie-app.webp');">
+                            <img src="assets/projects/cards/plant-disease-classifier.svg" alt="Plant Disease Classifier" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">Potato &amp; Plant Disease Classifier</div>
+                            <div class="card-desc">High-precision Deep Learning Computer Vision model using Convolutional Neural Networks (CNNs) for early agricultural crop pathology diagnosis with 98%+ validation accuracy.</div>
+                            <div class="card-tags">
+                                <span>TensorFlow</span>
+                                <span>CNNs</span>
+                                <span>Computer Vision</span>
+                                <span>FastAPI</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 4. AI News Automation -->
+                <a href="projects/ai-news-automation.html" class="card-link" data-category="ai-automation backend rag-ai">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/courier-app.webp');">
+                            <img src="assets/projects/cards/ai-news-automation.png" alt="AI News Automation" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">AI News Automation &amp; Digest Platform</div>
+                            <div class="card-desc">Autonomous scheduled workflow in n8n ingesting Google News RSS feeds, synthesizing daily headlines with Groq's high-speed LLaMA 3 inference, and emailing digests via Gmail.</div>
+                            <div class="card-tags">
+                                <span>n8n</span>
+                                <span>Groq API</span>
+                                <span>LLaMA 3</span>
+                                <span>Gmail API</span>
+                                <span>RSS Feed</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 5. Votera — AI Election Guide -->
+                <a href="projects/votera.html" class="card-link" data-category="rag-ai backend ai-automation">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/blood-pressure-app.webp');">
+                            <img src="assets/projects/cards/votera.jpg" alt="Votera AI Election Guide" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">Votera — AI Election &amp; Civic Platform</div>
+                            <div class="card-desc">Full-stack civic intelligence platform built with React 19 and FastAPI, featuring Gemini-grounded voter Q&amp;A, live constituency election results, and JWT authentication.</div>
+                            <div class="card-tags">
+                                <span>React 19</span>
+                                <span>FastAPI</span>
+                                <span>Gemini RAG</span>
+                                <span>SQLAlchemy</span>
+                                <span>JWT Auth</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 5. RAG Evaluation Framework -->
+                <a href="projects/self-healing-rag.html" class="card-link" data-category="rag-ai ml-dl">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/track-it-website.webp');">
+                            <img src="assets/projects/cards/rag-benchmarks.svg" alt="RAG Evaluation Framework" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">RAG Evaluation &amp; Benchmarking Suite</div>
+                            <div class="card-desc">Comprehensive automated benchmarking harness comparing dense embeddings, BM25 keyword search, and reciprocal rank fusion across faithfulness, relevancy, and context recall.</div>
+                            <div class="card-tags">
+                                <span>RAGAS</span>
+                                <span>LangChain</span>
+                                <span>Python</span>
+                                <span>ChromaDB</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- 6. DSA & Algorithmic Problem Solving -->
+                <a href="https://leetcode.com/u/mourya_tandasa/" target="_blank" rel="noopener noreferrer" class="card-link" data-category="backend ml-dl">
+                    <article class="card">
+                        <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/fin-tech-app.webp');">
+                            <img src="assets/projects/cards/leetcode-dsa.svg" alt="LeetCode & Algorithms" loading="lazy" width="800" height="520">
+                            <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-title">330+ Algorithmic Challenges Solved</div>
+                            <div class="card-desc">Demonstrated problem-solving rigor on LeetCode and Codolio across Dynamic Programming, Graph Theory, Binary Trees, and Asymptotic Complexity Optimization.</div>
+                            <div class="card-tags">
+                                <span>LeetCode</span>
+                                <span>Python</span>
+                                <span>Algorithms</span>
+                                <span>DSA</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="app-footer" class="app-footer"></footer>
+<script src="js/shared/layout.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script>gsap.registerPlugin(ScrollTrigger);</script>
+<script src="js/shared/slide-buttons.js"></script>
+<script src="js/shared/footer-reveal.js"></script>
+<script src="js/home/project-card-images.js"></script>
+<script src="js/home/project-filter.js"></script>
+<script src="js/home/cursor.js"></script>
+</body>
+</html>

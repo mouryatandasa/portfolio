@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Loader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   LOADER — copy everything between the LOADER markers
+   Swap the token values below for your site's real ones.
+   ========================================================= */
+:root {
+  --ld-bg: #0b0b0c;
+  --ld-fg: #f2f2ee;
+  --ld-muted: #6e6e68;
+  --ld-line: rgba(242, 242, 238, 0.12);
+  --ld-lime: #c6ff3d;
+  --ld-orange: #ff6b1a;
+}
+
+html.is-loading, html.is-loading body { overflow: hidden; }
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: all;
+}
+
+/* lime curtain that trails the panel on exit */
+.loader__curtain {
+  position: absolute;
+  inset: 0;
+  background: var(--ld-lime);
+}
+
+.loader__panel {
+  position: absolute;
+  inset: 0;
+  background: var(--ld-bg);
+  color: var(--ld-fg);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: clamp(20px, 4vw, 48px);
+  overflow: hidden;
+}
+
+/* faint grid texture */
+.loader__panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--ld-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ld-line) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, #000 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 10%, transparent 70%);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.loader__top,
+.loader__bottom {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.loader__tag {
+  font: 500 12px/1 "JetBrains Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ld-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.loader__pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ld-orange);
+  box-shadow: 0 0 0 0 rgba(255, 107, 26, 0.6);
+  animation: ld-pulse 1.4s ease-out infinite;
+}
+
+@keyframes ld-pulse {
+  70%  { box-shadow: 0 0 0 10px rgba(255, 107, 26, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 107, 26, 0); }
+}
+
+.loader__center {
+  position: relative;
+  align-self: center;
+  justify-self: center;
+  text-align: center;
+}
+
+.loader__name {
+  margin: 0;
+  font: 700 clamp(44px, 9vw, 128px)/0.95 "Bitter", serif;
+  letter-spacing: -0.03em;
+}
+
+.loader__word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+}
+
+.loader__word + .loader__word { margin-left: 0.22em; }
+
+.loader__char { display: inline-block; will-change: transform; }
+
+.loader__word--accent .loader__char { color: var(--ld-lime); }
+
+.loader__role {
+  margin: 18px 0 0;
+  font: 400 clamp(13px, 1.4vw, 16px)/1.4 "Inter", sans-serif;
+  color: var(--ld-muted);
+  overflow: hidden;
+}
+
+.loader__role span { display: inline-block; }
+
+.loader__role em {
+  font-style: normal;
+  color: var(--ld-orange);
+}
+
+.loader__count {
+  font: 500 clamp(56px, 12vw, 168px)/0.8 "JetBrains Mono", monospace;
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+}
+
+.loader__count sup {
+  font-size: 0.22em;
+  vertical-align: top;
+  margin-left: 4px;
+  color: var(--ld-lime);
+  letter-spacing: 0;
+}
+
+.loader__meta {
+  text-align: right;
+  display: grid;
+  gap: 10px;
+  justify-items: end;
+}
+
+/* progress line runs across the very bottom */
+.loader__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--ld-line);
+}
+
+.loader__bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--ld-lime), var(--ld-orange));
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+@media (max-width: 600px) {
+  .loader__meta .loader__tag:last-child { display: none; }
+}
+/* ======================= /LOADER ======================= */
+
+
+/* ---------- demo page only (not part of the loader) ---------- */
+body {
+  margin: 0;
+  background: var(--ld-bg);
+  color: var(--ld-fg);
+  font-family: "Inter", sans-serif;
+}
+.demo-hero {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 24px;
+}
+.demo-hero h2 {
+  font: 700 clamp(36px, 6vw, 80px)/1 "Bitter", serif;
+  margin: 0 0 16px;
+}
+.demo-hero h2 span { color: var(--ld-lime); }
+.demo-hero p { color: var(--ld-muted); margin: 0 0 28px; }
+.demo-replay {
+  font: 500 13px "JetBrains Mono", monospace;
+  background: transparent;
+  color: var(--ld-fg);
+  border: 1px solid var(--ld-line);
+  padding: 12px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  justify-self: center;
+}
+.demo-replay:hover { border-color: var(--ld-lime); color: var(--ld-lime); }
+</style>
+</head>
+<body>
+
+<!-- ======================= LOADER ======================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__curtain"></div>
+  <div class="loader__panel">
+    <div class="loader__top">
+      <span class="loader__tag">Twambi Musukwa — Portfolio</span>
+      <span class="loader__tag">Lilongwe, MW</span>
+    </div>
+
+    <div class="loader__center">
+      <h1 class="loader__name">
+        <span class="loader__word">Twambi</span><span class="loader__word loader__word--accent">Musukwa</span>
+      </h1>
+      <p class="loader__role"><span>UI/UX Designer <em>✦</em> Builder of things</span></p>
+    </div>
+
+    <div class="loader__bottom">
+      <div class="loader__count"><span id="loaderCount">000</span><sup>%</sup></div>
+      <div class="loader__meta">
+        <span class="loader__tag"><span class="loader__pulse"></span><span id="loaderStatus">Loading assets</span></span>
+        <span class="loader__tag">©2026</span>
+      </div>
+    </div>
+
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+</div>
+<!-- ======================= /LOADER ======================= -->
+
+
+<!-- demo page content -->
+<main class="demo-hero">
+  <h2>Designing <span>clear</span> products.</h2>
+  <p>Your hero section sits here — the loader reveals it.</p>
+  <button class="demo-replay" onclick="sessionStorage.removeItem('ld-seen'); location.reload();">↻ Replay loader</button>
+</main>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+/* ======================= LOADER JS ======================= */
+(function () {
+  const loader = document.getElementById('loader');
+  if (!loader) return;
+
+  const root = document.documentElement;
+  const done = () => {
+    loader.remove();
+    root.classList.remove('is-loading');
+    // start your hero animations on this event
+    window.dispatchEvent(new CustomEvent('loader:done'));
+  };
+
+  // Show once per browser session so repeat page visits aren't slowed down
+  let seen = false;
+  try { seen = sessionStorage.getItem('ld-seen') === '1'; } catch (e) {}
+  if (seen || typeof gsap === 'undefined') { done(); return; }
+  try { sessionStorage.setItem('ld-seen', '1'); } catch (e) {}
+
+  root.classList.add('is-loading');
+
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) {
+    const finish = () => gsap.to(loader, { autoAlpha: 0, duration: 0.4, onComplete: done });
+    document.readyState === 'complete' ? finish() : window.addEventListener('load', finish, { once: true });
+    return;
+  }
+
+  // Split words into characters
+  loader.querySelectorAll('.loader__word').forEach(word => {
+    word.innerHTML = [...word.textContent]
+      .map(c => `<span class="loader__char">${c}</span>`)
+      .join('');
+  });
+
+  const chars   = loader.querySelectorAll('.loader__char');
+  const countEl = document.getElementById('loaderCount');
+  const barEl   = document.getElementById('loaderBar');
+  const status  = document.getElementById('loaderStatus');
+  const panel   = loader.querySelector('.loader__panel');
+  const curtain = loader.querySelector('.loader__curtain');
+
+  const progress = { v: 0 };
+  const render = () => {
+    const v = Math.round(progress.v);
+    countEl.textContent = String(v).padStart(3, '0');
+    barEl.style.transform = `scaleX(${progress.v / 100})`;
+  };
+
+  // Intro
+  gsap.set(chars, { yPercent: 110 });
+  gsap.set(['.loader__role span', '.loader__tag', '.loader__count'], { autoAlpha: 0, y: 12 });
+
+  gsap.timeline({ defaults: { ease: 'expo.out' } })
+    .to(chars, { yPercent: 0, duration: 1.1, stagger: 0.035 })
+    .to('.loader__role span', { autoAlpha: 1, y: 0, duration: 0.8 }, '-=0.7')
+    .to(['.loader__tag', '.loader__count'], { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.05 }, '-=0.8');
+
+  // Count up toward 90 while the page loads (min ~1.6s so it never flashes)
+  const crawl = gsap.to(progress, { v: 90, duration: 1.8, ease: 'power2.out', onUpdate: render });
+
+  const minTime = new Promise(r => setTimeout(r, 1600));
+  const pageLoaded = new Promise(r =>
+    document.readyState === 'complete' ? r() : window.addEventListener('load', r, { once: true })
+  );
+
+  Promise.all([minTime, pageLoaded]).then(() => {
+    crawl.kill();
+    status.textContent = 'Ready';
+
+    gsap.timeline({ onComplete: done })
+      .to(progress, { v: 100, duration: 0.5, ease: 'power3.inOut', onUpdate: render })
+      .to(chars, { yPercent: -110, duration: 0.7, stagger: 0.02, ease: 'expo.in' }, '+=0.15')
+      .to(['.loader__role span', '.loader__tag', '.loader__count'],
+          { autoAlpha: 0, y: -12, duration: 0.4, stagger: 0.03, ease: 'power2.in' }, '<')
+      .to(panel,   { yPercent: -100, duration: 1, ease: 'expo.inOut' }, '-=0.15')
+      .to(curtain, { yPercent: -100, duration: 1, ease: 'expo.inOut' }, '<0.12');
+  });
+})();
+/* ====================== /LOADER JS ====================== */
+</script>
+</body>
+</html>

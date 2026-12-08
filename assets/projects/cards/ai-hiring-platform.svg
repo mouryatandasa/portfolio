@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ats-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120c06"/>
+      <stop offset="50%" stop-color="#1a1108"/>
+      <stop offset="100%" stop-color="#0a0703"/>
+    </linearGradient>
+    <linearGradient id="amber-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c1a0c" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1a0f07" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="ats-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3b2310" />
+    </pattern>
+    <filter id="amber-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="520" rx="16" fill="url(#ats-bg)"/>
+  <rect width="800" height="520" rx="16" fill="url(#ats-dots)" opacity="0.6"/>
+  <rect width="800" height="520" rx="16" fill="none" stroke="#3d240f" stroke-width="2"/>
+
+  <!-- Window Header -->
+  <rect x="0" y="0" width="800" height="48" rx="16" fill="#1c1107"/>
+  <rect x="0" y="46" width="800" height="2" fill="#2d1a0b"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="96" y="29" fill="#b08b6b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', monospace" font-size="13" font-weight="500">ats-microservices // symbiosis-technologies-pipeline.py</text>
+  <rect x="610" y="14" width="166" height="22" rx="11" fill="#331805" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="624" cy="25" r="4" fill="#f59e0b" filter="url(#amber-glow)"/>
+  <text x="636" y="29" fill="#fde68a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', monospace" font-size="11" font-weight="600">CELERY + REDIS WORKERS</text>
+
+  <!-- Architecture Flow -->
+
+  <!-- Node 1: Ingestion API -->
+  <g transform="translate(36, 76)">
+    <rect width="210" height="110" rx="10" fill="url(#amber-card)" stroke="#573315" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#f59e0b" font-family="monospace" font-size="10" font-weight="700">INGESTION SERVICE</text>
+    <text x="16" y="50" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">FastAPI Async Ingestion</text>
+    <text x="16" y="72" fill="#d4a373" font-family="-apple-system, sans-serif" font-size="11">Batch PDF / DOCX Ingestion</text>
+    <text x="16" y="94" fill="#9e7b57" font-family="monospace" font-size="10">Pydantic Schema Validation</text>
+  </g>
+
+  <!-- Flow 1 -->
+  <path d="M 246 131 L 290 131" stroke="#f59e0b" stroke-width="2"/>
+  <polygon points="290,127 298,131 290,135" fill="#f59e0b"/>
+
+  <!-- Node 2: Message Queue -->
+  <g transform="translate(298, 76)">
+    <rect width="200" height="110" rx="10" fill="url(#amber-card)" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#fb923c" font-family="monospace" font-size="10" font-weight="700">MESSAGE BROKER</text>
+    <text x="16" y="50" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Redis Task Queue</text>
+    <text x="16" y="72" fill="#d4a373" font-family="-apple-system, sans-serif" font-size="11">Decoupled Asynchronous Buffers</text>
+    <text x="16" y="94" fill="#fb923c" font-family="monospace" font-size="10">Zero HTTP Thread Blocking</text>
+  </g>
+
+  <!-- Flow 2 -->
+  <path d="M 498 131 L 542 131" stroke="#f59e0b" stroke-width="2"/>
+  <polygon points="542,127 550,131 542,135" fill="#f59e0b"/>
+
+  <!-- Node 3: Celery Workers -->
+  <g transform="translate(550, 76)">
+    <rect width="214" height="110" rx="10" fill="url(#amber-card)" stroke="#573315" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#f59e0b" font-family="monospace" font-size="10" font-weight="700">WORKER POOL</text>
+    <text x="16" y="50" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Celery Distributed Nodes</text>
+    <text x="16" y="72" fill="#d4a373" font-family="-apple-system, sans-serif" font-size="11">Text extraction &amp; entity parsing</text>
+    <text x="16" y="94" fill="#9e7b57" font-family="monospace" font-size="10">Autoscaling worker concurrency</text>
+  </g>
+
+  <!-- Downward Flow -->
+  <path d="M 657 186 L 657 222 L 530 222" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <polygon points="530,218 522,222 530,226" fill="#f59e0b"/>
+
+  <!-- Node 4: Semantic Embedding & Matching Engine -->
+  <g transform="translate(36, 222)">
+    <rect width="480" height="136" rx="10" fill="#1c1107" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="16" y="14" width="138" height="18" rx="9" fill="#422006"/>
+    <text x="24" y="27" fill="#fde68a" font-family="monospace" font-size="9" font-weight="700">ATS MATCHING ENGINE</text>
+    
+    <text x="16" y="52" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Semantic Vector Alignment (all-MiniLM-L6-v2)</text>
+    <text x="16" y="74" fill="#d4a373" font-family="-apple-system, sans-serif" font-size="11">Cosine distance scoring between candidate experience and role requisitions</text>
+    
+    <!-- Mini progress score preview -->
+    <g transform="translate(16, 92)">
+      <rect width="448" height="28" rx="6" fill="#0d0703" stroke="#331c0a" stroke-width="1"/>
+      <text x="12" y="19" fill="#fde68a" font-family="monospace" font-size="11">Top Match: AI Backend Engineer &bull; Cosine Similarity: 0.942</text>
+    </g>
+  </g>
+
+  <!-- Node 5: Database -->
+  <g transform="translate(540, 222)">
+    <rect width="224" height="136" rx="10" fill="url(#amber-card)" stroke="#573315" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#f59e0b" font-family="monospace" font-size="10" font-weight="700">PERSISTENCE</text>
+    <text x="16" y="52" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">PostgreSQL + Docker</text>
+    <text x="16" y="74" fill="#d4a373" font-family="-apple-system, sans-serif" font-size="11">Normalized Schemas</text>
+    <text x="16" y="94" fill="#9e7b57" font-family="monospace" font-size="10">Candidate Profiles &amp; Rankings</text>
+    <text x="16" y="116" fill="#22c55e" font-family="monospace" font-size="10">ACID Compliant Transactions</text>
+  </g>
+
+  <!-- Flow between Node 4 and Node 5 -->
+  <path d="M 516 290 L 540 290" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- Bottom Analytics Bar -->
+  <rect x="36" y="378" width="728" height="114" rx="12" fill="#140b04" stroke="#2d1708" stroke-width="1.5"/>
+
+  <g transform="translate(60, 400)">
+    <text x="0" y="16" fill="#b08b6b" font-family="monospace" font-size="11">PROCESSING TIME</text>
+    <text x="0" y="48" fill="#f59e0b" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">-40%</text>
+    <text x="0" y="72" fill="#22c55e" font-family="monospace" font-size="11">&darr; Recruiter screening turnaround</text>
+  </g>
+
+  <line x1="250" y1="396" x2="250" y2="474" stroke="#261307" stroke-width="1"/>
+
+  <g transform="translate(280, 400)">
+    <text x="0" y="16" fill="#b08b6b" font-family="monospace" font-size="11">BATCH CAPACITY</text>
+    <text x="0" y="48" fill="#ffffff" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">12k / hr</text>
+    <text x="0" y="72" fill="#f59e0b" font-family="monospace" font-size="11">Celery asynchronous workers</text>
+  </g>
+
+  <line x1="470" y1="396" x2="470" y2="474" stroke="#261307" stroke-width="1"/>
+
+  <g transform="translate(500, 400)">
+    <text x="0" y="16" fill="#b08b6b" font-family="monospace" font-size="11">SEMANTIC ATS RANKING</text>
+    <text x="0" y="48" fill="#fb923c" font-family="-apple-system, sans-serif" font-size="28" font-weight="700">93.6%</text>
+    <text x="0" y="72" fill="#b08b6b" font-family="monospace" font-size="11">Recruiter validation benchmark</text>
+  </g>
+</svg>

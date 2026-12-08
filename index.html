@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mourya Tandasa — AI Backend Engineer</title>
+    <link rel="icon" href="assets/shared/me.jpeg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+<script src="js/home/loader.js"></script>
+<div class="cursor-follower">
+    <div class="cursor-circle"></div>
+    <span>VIEW</span>
+</div>
+<header id="app-header"></header>
+
+<!-- Page transition overlay -->
+<div id="page-overlay"></div>
+
+<main id="home" class="container">
+    <div>
+        <!-- Hero vertical lines wrapper: covers hero + projects marquee and fades at the marquee end -->
+        <div class="hero-lines-wrap">
+            <img class="hero-lines-img" src="assets/home/hero/grid-lines.svg" alt="" aria-hidden="true">
+
+            <section class="hero">
+                <!-- Floating pill badges -->
+                <img src="assets/home/hero/branding.svg" alt="GenAI & RAG" class="hero-pill hero-pill--branding" aria-hidden="true">
+                <img src="assets/home/hero/software.svg" alt="Software" class="hero-pill hero-pill--software" aria-hidden="true">
+                <img src="assets/home/hero/ui-ux.svg" alt="FastAPI" class="hero-pill hero-pill--uiux" aria-hidden="true">
+
+                <div class="avatar-wrap">
+                    <div class="avatar">
+                        <img id="hero-avatar" src="assets/shared/me.jpeg" alt="Mourya Tandasa" width="360" height="360" style="object-fit:cover; width:100%; height:100%;">
+                    </div>
+                    <div id="hero-greeting" class="chip"><span class="available-dot dot--online"></span>Hi I am Mourya</div>
+                </div>
+                <h1 id="hero-heading"> I'm an AI Backend Engineer &amp;<br>
+                    Generative AI Developer.</h1>
+
+                <p id="hero-sub" class="sub">
+                    Building scalable AI-powered systems, enterprise RAG pipelines, and high-performance microservices with FastAPI, LangChain, and Docker.
+                </p>
+                <div class="hero-btns-wrap">
+                    <div class="hero-btns">
+                        <a id="hero-btn-1" href="mailto:mouryatandasa4314@gmail.com" class="btn btn-slide">
+                    <span class="btn-slide-inner">
+                        <span class="btn-slide-default">Contact me</span>
+                        <span class="btn-slide-hover">Contact me</span>
+                    </span>
+                        </a>
+                        <a id="hero-btn-2" href="assets/shared/mourya-resume.pdf" target="_blank" rel="noopener noreferrer" class="btn hero-cv-btn btn-slide">
+                    <span class="btn-slide-inner">
+                        <span class="btn-slide-default">View my CV</span>
+                        <span class="btn-slide-hover">View my CV</span>
+                    </span>
+                        </a>
+                    </div>
+                    <div class="hero-lets-chat" aria-hidden="true">
+                        <img src="assets/home/hero/lets-chat.svg" alt="Lets Chat">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hero project preview marquee -->
+            <div class="hero-proj-marquee-wrap">
+                <div class="hero-proj-track">
+                    <!-- Group 1 -->
+                    <div class="hero-proj-card"><img src="assets/projects/cards/self-healing-rag.svg" alt="Self-Healing RAG System" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/brohud-ai-support.svg" alt="Brohud AI Customer Support" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/plant-disease-classifier.svg" alt="Plant Disease Classifier" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/ai-news-automation.png" alt="AI News Automation" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/votera.jpg" alt="Votera AI Election Guide" width="800" height="520"></div>
+                    <!-- Group 2 (duplicate for seamless loop) -->
+                    <div class="hero-proj-card"><img src="assets/projects/cards/self-healing-rag.svg" alt="Self-Healing RAG System" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/brohud-ai-support.svg" alt="Brohud AI Customer Support" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/plant-disease-classifier.svg" alt="Plant Disease Classifier" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/ai-news-automation.png" alt="AI News Automation" width="800" height="520"></div>
+                    <div class="hero-proj-card"><img src="assets/projects/cards/votera.jpg" alt="Votera AI Election Guide" width="800" height="520"></div>
+                </div>
+            </div>
+
+        </div><!-- /.hero-lines-wrap -->
+
+        <section id="about" style="text-align:center;">
+            <div class="chip"><span class="dot"></span>My Tech Stack</div>
+            <div class="pill-row">
+                <div class="lang-marquee" aria-hidden="false">
+                    <div class="marquee-track" aria-hidden="true">
+                        <div class="marquee-group">
+                            <div class="marquee-item"><img src="assets/home/about/languages.svg" alt="languages"></div>
+                        </div>
+                        <div class="marquee-group" aria-hidden="true">
+                            <div class="marquee-item"><img src="assets/home/about/languages.svg" alt="languages"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pill-row marquee-bottom" style="margin-top:12px;">
+                <div class="lang-marquee rtl" aria-hidden="false">
+                    <div class="marquee-track-rtl" aria-hidden="true">
+                        <div class="marquee-group">
+                            <div class="marquee-item"><img src="assets/home/about/frameworks.svg" alt="frameworks"></div>
+                        </div>
+                        <div class="marquee-group" aria-hidden="true">
+                            <div class="marquee-item"><img src="assets/home/about/frameworks.svg" alt="frameworks"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="spacer"></div>
+
+        <section class="hero-intro">
+
+            <!-- Polaroid Gallery: Extra photos removed; add your own images here later -->
+            <div class="polaroid polaroid-3">
+                <img src="./assets/shared/me.jpeg" alt="Mourya Tandasa" loading="lazy" width="603" height="797" style="object-fit:cover;">
+            </div>
+
+            <p class="intro-text">
+                <span class="words">Architecting</span>
+                <span class="words">intelligent</span>
+                <span class="toggle toggle-mint-red"><img src="./assets/home/hero-intro/switch.webp" alt="AI switch" loading="lazy" width="396" height="213"></span>
+                <span class="words">AI</span>
+                <span class="words">systems</span>
+                <span class="highlight-pill word">GenAI &amp; RAG</span>
+                <span class="words">with</span>
+                <span class="emoji words">⚡</span>
+                <span class="words">scalable</span>
+                <span class="words">FastAPI</span>
+                <span class="words">microservices.</span>
+                <span class="words">Solving</span>
+                <span class="words">330+</span>
+                <span class="words">DSA</span>
+                <span class="words">problems</span>
+                <span class="words">across</span>
+                <span class="words">LLMs,</span>
+                <span class="words">Vector DBs,</span>
+                <span class="words">Docker</span>
+                <span class="words">and</span>
+                <span class="toggle toggle-red-orange"><img src="./assets/home/hero-intro/gradient-bg.webp" alt="Gradient bg" loading="lazy" width="552" height="212"></span>
+                <span class="words">Async Queues.</span>
+            </p>
+
+        </section>
+
+
+        <section id="projects" style="margin-bottom: 40px;" >
+
+            <div>
+
+                <div class="projects-header">
+                    <div class="projects-badge">
+                        <div class="section-label" ><span class="dot"></span>My Projects</div>
+
+                    </div>
+
+                    <h2 class="projects-title">Selected <span class="title-muted">Work</span></h2>
+
+                    <div class="filter-bar">
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="ri-grid-fill"></i>
+                            <span> All </span>
+                        </button>
+                        <button class="filter-btn" data-filter="rag-ai">
+                            <i class="ri-brain-line"></i>
+                            <span>RAG &amp; GenAI</span>
+                        </button>
+                        <button class="filter-btn" data-filter="backend">
+                            <i class="ri-server-line"></i>
+                            <span>Backend &amp; APIs</span>
+                        </button>
+                        <button class="filter-btn" data-filter="ml-dl">
+                            <i class="ri-cpu-line"></i>
+                            <span>Deep Learning</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="projects" id="projectsGrid">
+
+                    <a href="projects/self-healing-rag.html" class="card-link" data-category="rag-ai backend">
+                        <article class="card">
+                            <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/blood-pressure-app.webp');">
+                                <img src="assets/projects/cards/self-healing-rag.svg" alt="Self-Healing RAG System Architecture" loading="lazy" width="800" height="520">
+                                <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="card-body">
+                                <div class="card-title">Self-Healing RAG System</div>
+                                <div class="card-desc">Enterprise-grade hybrid retrieval pipeline (BM25 + Dense vector search + RRF + Cross-Encoder reranking) with self-healing response regeneration and real-time SSE streaming.</div>
+                                <div class="card-tags">
+                                    <span>RAG</span>
+                                    <span>FastAPI</span>
+                                    <span>LangChain</span>
+                                    <span>ChromaDB</span>
+                                    <span>Docker</span>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                    <a href="projects/brohud-customer-support.html" class="card-link" data-category="rag-ai backend">
+                        <article class="card">
+                            <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/influencer-malawi-app.webp');">
+                                <img src="assets/projects/cards/brohud-ai-support.svg" alt="Brohud AI Customer Support Platform" loading="lazy" width="800" height="520">
+                                <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="card-body">
+                                <div class="card-title">Brohud AI Customer Support Platform</div>
+                                <div class="card-desc">Multi-agent support architecture powered by Lemma SDK for intent detection, tool selection, and automated order tracking with Pydantic-validated REST APIs.</div>
+                                <div class="card-tags">
+                                    <span>FastAPI</span>
+                                    <span>Multi-Agent</span>
+                                    <span>Lemma SDK</span>
+                                    <span>REST APIs</span>
+                                    <span>Redis</span>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                    <a href="projects/plant-disease-classifier.html" class="card-link" data-category="ml-dl backend">
+                        <article class="card">
+                            <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/movie-app.webp');">
+                                <img src="assets/projects/cards/plant-disease-classifier.svg" alt="Plant Disease Classifier CNN" loading="lazy" width="800" height="520">
+                                <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="card-body">
+                                <div class="card-title">Plant Disease Classifier</div>
+                                <div class="card-desc">End-to-end deep learning system for potato disease diagnosis using a custom CNN architecture, Pillow image preprocessing, and a low-latency FastAPI inference service.</div>
+                                <div class="card-tags">
+                                    <span>Deep Learning</span>
+                                    <span>TensorFlow</span>
+                                    <span>CNN</span>
+                                    <span>FastAPI</span>
+                                    <span>OpenCV</span>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                    <a href="projects/ai-news-automation.html" class="card-link" data-category="rag-ai backend">
+                        <article class="card">
+                            <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/courier-app.webp');">
+                                <img src="assets/projects/cards/ai-news-automation.png" alt="AI News Automation" loading="lazy" width="800" height="520">
+                                <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="card-body">
+                                <div class="card-title">AI News Automation</div>
+                                <div class="card-desc">Autonomous daily intelligence pipeline orchestrated in n8n. Ingests Google News RSS feeds, synthesizes headlines via Groq Cloud (LLaMA 3 8B), and dispatches formatted digests via Gmail.</div>
+                                <div class="card-tags">
+                                    <span>n8n</span>
+                                    <span>Groq API</span>
+                                    <span>LLaMA 3</span>
+                                    <span>Gmail API</span>
+                                    <span>RSS Feed</span>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                    <a href="projects/votera.html" class="card-link" data-category="rag-ai backend">
+                        <article class="card">
+                            <div class="card-media" style="--card-bg-img: url('../assets/home/project-cards/backgrounds/blood-pressure-app.webp');">
+                                <img src="assets/projects/cards/votera.jpg" alt="Votera AI Election Guide" loading="lazy" width="800" height="520">
+                                <div class="card-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="card-body">
+                                <div class="card-title">Votera — AI Election &amp; Civic Platform</div>
+                                <div class="card-desc">Full-stack civic intelligence platform built with React 19 and FastAPI, featuring Gemini-grounded voter Q&amp;A, live constituency election results, and JWT authentication.</div>
+                                <div class="card-tags">
+                                    <span>React 19</span>
+                                    <span>FastAPI</span>
+                                    <span>Gemini RAG</span>
+                                    <span>SQLAlchemy</span>
+                                    <span>JWT Auth</span>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="view-all-wrap">
+                <a href="projects.html" class="btn hero-cv-btn btn-slide view-all-btn">
+                    <span class="btn-slide-inner">
+                        <span class="btn-slide-default">View all projects</span>
+                        <span class="btn-slide-hover">View all projects</span>
+                    </span>
+                    <i class="ri-arrow-right-up-line view-all-arrow" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div id="extra-projects" style="display: none; margin-top: 22px;">
+                <div class="projects" style="justify-content: center;">
+
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <div class="section-label"><span class="dot"></span>Experience</div>
+            <div class="we-cards">
+
+                <!-- Symbiosis Technologies -->
+                <div class="we-card">
+                    <div class="we-card-top">
+                        <div class="we-card-logo-box"><i class="ri-cpu-line" style="font-size: 34px; color: #6cc7f4;"></i></div>
+                        <div class="we-card-headtext">
+                            <div class="we-card-header">
+                                <span class="we-card-company">Symbiosis Technologies &mdash; Backend Engineer Intern</span>
+                            </div>
+                            <div class="we-card-date">May 2026 - Jul 2026</div>
+                        </div>
+                    </div>
+                    <div class="we-card-desc">
+                        Engineered Python and FastAPI backend microservices for the V1 release of an AI hiring platform: PDF/DOCX parsing (pdfplumber), structured candidate extraction, ATS scoring, and semantic job matching using all-MiniLM-L6-v2 embeddings and LLM APIs. Built HR and Candidate AI assistants with prompt engineering, vector embeddings, and llama-3.3-70b to deliver automated job recommendations, interview generation, and conversational REST APIs with Pydantic schemas.<br><br>
+                        Scaled platform to V2 by building backend services for AI candidate assessments and interactive mock interviews. Boosted throughput and reduced latency using FastAPI, Celery, Redis, Docker, and MongoDB for async task queuing, session caching, and containerized deployment.
+                    </div>
+                    <div class="we-card-meta">
+                        <span class="we-card-meta-label">Internship</span>
+                        <span class="we-card-meta-value">Visakhapatnam, India</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-label"><span class="dot"></span>Education</div>
+            <div class="we-cards">
+
+                <!-- B.Tech -->
+                <div class="we-card">
+                    <div class="we-card-top">
+                        <div class="we-card-logo-box" style="max-width: 100px; width: 48px; max-height: 52px; border-radius: 8px; overflow: hidden;"><img src="assets/home/education/vignan-logo.jpg" alt="Vignan's Institute of Information Technology" loading="lazy" width="120" height="120" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                        <div class="we-card-headtext">
+                            <div class="edu-card-title">B.Tech in Computer Science and Engineering (Artificial Intelligence)</div>
+                            <div class="edu-card-years">2024 &nbsp; Present &nbsp;&bull;&nbsp; CGPA: 8.0</div>
+                        </div>
+                    </div>
+                    <div class="edu-card-desc">
+                        Specializing in Artificial Intelligence and Machine Learning. Advanced coursework in deep learning, large language models, retrieval-augmented generation (RAG), distributed computing, database management systems, and algorithmic problem-solving.
+                    </div>
+                    <div class="edu-card-school">Vignan’s Institute of Information Technology</div>
+                    <div class="edu-card-location">Visakhapatnam, Andhra Pradesh, India</div>
+                </div>
+
+                <div class="section-separator"></div>
+
+                <!-- Diploma -->
+                <div class="we-card">
+                    <div class="we-card-top">
+                        <div class="we-card-logo-box"><i class="ri-award-line" style="font-size: 34px; color: #6cc7f4;"></i></div>
+                        <div class="we-card-headtext">
+                            <div class="edu-card-title">Diploma in Computer Science and Engineering</div>
+                            <div class="edu-card-years">2021 &nbsp; 2024 &nbsp;&bull;&nbsp; CGPA: 7.5</div>
+                        </div>
+                    </div>
+                    <div class="edu-card-desc">
+                        Completed comprehensive foundational studies in computer science, object-oriented programming, data structures, relational database systems, and networking.
+                    </div>
+                    <div class="edu-card-school">Balaji Polytechnic College</div>
+                    <div class="edu-card-location">Vizianagaram, Andhra Pradesh, India</div>
+                </div>
+
+                <div class="section-separator"></div>
+
+                <!-- SSC -->
+                <div class="we-card">
+                    <div class="we-card-top">
+                        <div class="we-card-logo-box"><i class="ri-book-read-line" style="font-size: 34px; color: #e58b88;"></i></div>
+                        <div class="we-card-headtext">
+                            <div class="edu-card-title">Secondary School Certificate (SSC)</div>
+                            <div class="edu-card-years">2016 &nbsp; 2021 &nbsp;&bull;&nbsp; CGPA: 7.2</div>
+                        </div>
+                    </div>
+                    <div class="edu-card-desc">
+                        Secondary schooling with distinction, focusing on mathematics, physical sciences, and computer literacy.
+                    </div>
+                    <div class="edu-card-school">Government High School</div>
+                    <div class="edu-card-location">Santhabommali, Andhra Pradesh, India</div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="processes">
+            <div class="section-label"><span class="dot"></span>Process</div>
+            <div class="processes-grid">
+                <div class="process-card">
+                    <div class="process-top">
+                        <div class="process-number">01</div>
+                    </div>
+                    <div class="process-title">Problem &amp; Data Framing</div>
+                    <div class="process-desc">Analyzing domain requirements, document modalities, retrieval latency thresholds, and LLM orchestration strategies.</div>
+                </div>
+                <div class="process-card">
+                    <div class="process-top">
+                        <div class="process-number">02</div>
+                    </div>
+                    <div class="process-title">Architecture &amp; Schemas</div>
+                    <div class="process-desc">Designing Pydantic data contracts, token-aware chunking boundaries, vector database indexing, and caching layers.</div>
+                </div>
+                <div class="process-card">
+                    <div class="process-top">
+                        <div class="process-number">03</div>
+                    </div>
+                    <div class="process-title">Pipeline Engineering</div>
+                    <div class="process-desc">Developing modular FastAPI services, LangChain/LangGraph agent graphs, Celery async task queues, and Redis sessions.</div>
+                </div>
+                <div class="process-card">
+                    <div class="process-top">
+                        <div class="process-number">04</div>
+                    </div>
+                    <div class="process-title">Evaluation &amp; Benchmarking</div>
+                    <div class="process-desc">Validating faithfulness and context relevance with RAGAS, tuning retrieval rerankers, and optimizing CPU/GPU inference latency.</div>
+                </div>
+                <div class="process-card">
+                    <div class="process-top">
+                        <div class="process-number">05</div>
+                    </div>
+                    <div class="process-title">Docker &amp; Deployment</div>
+                    <div class="process-desc">Packaging containerized microservices via Docker, setting up SSE streaming endpoints, and deploying production-grade APIs.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="section-label"><span class="dot"></span>Services &amp; Specialties</div>
+            <div class="services-heading">Engineering Scalable AI &amp;<br> High-Performance<span class="muted"> Backend Systems</span></div>
+
+            <div class="services-grid">
+
+                <!-- Enterprise RAG & GenAI -->
+                <div class="svc-card">
+                    <div class="svc-img"><i class="ri-brain-line" style="font-size: 38px; color: #6cc7f4;"></i></div>
+                    <div class="svc-text">
+                        <div class="svc-title">Enterprise RAG &amp; GenAI</div>
+                        <div class="svc-desc">Hybrid retrieval (BM25 + Dense vector search + RRF + Cross-Encoder reranking), self-healing validation, token-aware chunking, and multi-agent LLM workflows with LangChain &amp; LangGraph.</div>
+                    </div>
+                </div>
+
+                <!-- Backend Microservices -->
+                <div class="svc-card">
+                    <div class="svc-img"><i class="ri-server-line" style="font-size: 38px; color: #f7b059;"></i></div>
+                    <div class="svc-text">
+                        <div class="svc-title">Backend &amp; Microservices</div>
+                        <div class="svc-desc">Production-grade FastAPI REST APIs, async task processing with Celery &amp; Redis, robust Pydantic schemas, and containerized Docker microservices.</div>
+                    </div>
+                </div>
+
+                <!-- Deep Learning & Computer Vision -->
+                <div class="svc-card">
+                    <div class="svc-img"><i class="ri-cpu-line" style="font-size: 38px; color: #e58b88;"></i></div>
+                    <div class="svc-text">
+                        <div class="svc-title">Deep Learning &amp; Computer Vision</div>
+                        <div class="svc-desc">Custom CNN architectures with TensorFlow for disease classification, Pillow-based image preprocessing pipelines, and optimized low-latency CPU/GPU model inference.</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+
+        <section id="why-choose-me">
+            <div class="wcm-heading">Many Reasons why you<br>Should <span class="muted">Choose Me</span></div>
+            <div class="wcm-wrapper">
+
+                <!-- Row 1: 3 cards -->
+                <div class="wcm-row-top">
+
+                    <!-- Popular Services -->
+                    <div class="wcm-card wcm-popular">
+                        <div class="wcm-card-title">Core Tech Stack</div>
+                        <div class="wcm-card-desc">Production-grade AI, GenAI &amp; backend engineering</div>
+                        <div class="wcm-popular-marquees">
+                            <!-- First line: moves left -->
+                            <div class="wcm-icon-marquee">
+                                <div class="wcm-icon-track">
+                                    <div class="wcm-icon-group">
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/python.svg" alt="Python" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/fastapi.svg" alt="FastAPI" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/langchain.svg" alt="LangChain" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/tensorflow.svg" alt="TensorFlow" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/postman.svg" alt="Postman" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/redis.svg" alt="Redis" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/postgresql.svg" alt="PostgreSQL" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/docker.svg" alt="Docker" loading="lazy"></div>
+                                    </div>
+                                    <div class="wcm-icon-group" aria-hidden="true">
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/python.svg" alt="Python" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/fastapi.svg" alt="FastAPI" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/langchain.svg" alt="LangChain" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/tensorflow.svg" alt="TensorFlow" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/postman.svg" alt="Postman" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/redis.svg" alt="Redis" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/postgresql.svg" alt="PostgreSQL" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-1/docker.svg" alt="Docker" loading="lazy"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Second line: moves right -->
+                            <div class="wcm-icon-marquee">
+                                <div class="wcm-icon-track-rtl">
+                                    <div class="wcm-icon-group">
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/docker.svg" alt="Docker" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/git.svg" alt="Git" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/github.svg" alt="GitHub" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/postgresql.svg" alt="PostgreSQL" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/redis.svg" alt="Redis" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/mongodb.svg" alt="MongoDB" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/chromadb.svg" alt="ChromaDB" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/vercel.svg" alt="Vercel" loading="lazy"></div>
+                                    </div>
+                                    <div class="wcm-icon-group" aria-hidden="true">
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/docker.svg" alt="Docker" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/git.svg" alt="Git" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/github.svg" alt="GitHub" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/postgresql.svg" alt="PostgreSQL" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/redis.svg" alt="Redis" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/mongodb.svg" alt="MongoDB" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/chromadb.svg" alt="ChromaDB" loading="lazy"></div>
+                                        <div class="wcm-icon-item"><img src="assets/home/why-choose-me/logos-row-2/vercel.svg" alt="Vercel" loading="lazy"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Robust Products (dark card) -->
+                    <div class="wcm-card wcm-robust">
+                        <div class="wcm-card-title">Robust products</div>
+                        <div class="wcm-card-img"><img src="assets/home/why-choose-me/robust.webp" alt="Robust Products" loading="lazy" width="1023" height="1017"></div>
+                    </div>
+
+                    <!-- Vast Knowledge -->
+                    <div class="wcm-card wcm-vast">
+                        <div class="wcm-card-title">Vast Knowledge</div>
+                        <div class="wcm-card-desc">Broad expertise across AI systems and backend architecture</div>
+                        <div class="wcm-card-img"><img src="assets/home/why-choose-me/vast-knowledge.svg" alt="Vast Knowledge" loading="lazy" width="366" height="252"></div>
+                    </div>
+
+                </div>
+
+                <!-- Row 2: 2 cards -->
+                <div class="wcm-row-bottom">
+
+                    <!-- Fast Execution -->
+                    <div class="wcm-card wcm-fast">
+                        <div class="wcm-card-title">Fast Execution</div>
+                        <div class="wcm-card-desc">Delivering high-quality work on tight timelines</div>
+                        <div class="wcm-card-img"><img src="assets/home/why-choose-me/fast-execution.webp" alt="Fast Execution" loading="lazy" width="882" height="468"></div>
+                    </div>
+
+                    <!-- Collaboration -->
+                    <div class="wcm-card wcm-collab">
+                        <div class="wcm-card-title">Collaboration</div>
+                        <div class="wcm-card-desc">Clear communication and partnership throughout projects</div>
+                        <!-- Empty placeholder: add team / collaboration photos here later -->
+                        <div class="wcm-card-img" style="min-height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1.5px dashed rgba(255,255,255,0.14); border-radius: 12px; margin: 16px 20px 20px; background: rgba(255,255,255,0.015);">
+                            <i class="ri-team-line" style="font-size: 32px; color: rgba(255,255,255,0.25); margin-bottom: 8px;"></i>
+                            <span style="color: rgba(255,255,255,0.4); font-size: 11px; font-family: monospace;">[ Empty placeholder &mdash; Add team photos later ]</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section id="tools-section" class="tools-section">
+            <!-- Floating tool icons -->
+            <div class="tools-float-icon"><img src="assets/home/tools/python.svg" alt="Python" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/fastapi.svg" alt="FastAPI" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/docker.svg" alt="Docker" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/langchain.svg" alt="LangChain" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/tensorflow.svg" alt="TensorFlow" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/redis.svg" alt="Redis" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/postgresql.svg" alt="PostgreSQL" loading="lazy"></div>
+            <div class="tools-float-icon"><img src="assets/home/tools/vscode.svg" alt="VS Code" loading="lazy"></div>
+            <!-- Center text -->
+            <div class="tools-center-text">
+                <h2>A Collection of Technologies I Use to<span class="muted"> Build Systems</span></h2>
+                <p>AI, Machine Learning &amp; Backend Frameworks</p>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <div class="section-label"><span class="dot"></span>About me</div>
+        <section id="about-me" class="about-me-section">
+
+
+            <div class="about-me-heading">
+
+                <h2>Architecting intelligent systems that<br>bridge <span class="muted">AI and Scalable Backends</span></h2>
+            </div>
+
+            <!-- Bio card -->
+            <div class="about-me-bio">
+                <div class="about-me-img">
+                    <img src="assets/shared/me.jpeg" alt="Mourya Tandasa" loading="lazy" width="600" height="600" style="object-fit:cover; border-radius: 16px;">
+                </div>
+                <div class="about-me-text">
+                    <p><strong>I'm Tandasa Mourya, an AI Backend Engineer</strong> specializing in Artificial Intelligence with hands-on experience developing enterprise RAG pipelines, LLM workflows, and production-ready microservices.</p>
+                    <p></p>
+                    <p><strong>I build scalable, intelligent backend systems</strong>, crafting robust REST APIs with FastAPI, Celery, Redis, and Docker &mdash; from asynchronous task distribution and vector search to low-latency model inference.</p>
+                    <p></p>
+                    <p><strong>Strong problem-solving foundation:</strong> Having solved <strong>330+ DSA problems on LeetCode</strong> and holding an 8.0 CGPA at Vignan's Institute of Information Technology, I bring algorithmic rigor and architectural precision to every system I design.</p>
+                    <p></p>
+                    <p><strong>Passionate about cutting-edge GenAI:</strong> From hybrid BM25 + dense vector retrieval and self-healing validation to multi-agent tool execution with LangChain and LangGraph.</p>
+                </div>
+            </div>
+
+            <!-- Stats row -->
+            <div class="about-me-stats">
+                <div class="about-me-stat">
+                    <div class="stat-number">330+</div>
+                    <div class="stat-label">LeetCode Solved</div>
+                </div>
+                <div class="about-me-stat">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Production AI Services</div>
+                </div>
+                <div class="about-me-stat">
+                    <div class="stat-number">8.0</div>
+                    <div class="stat-label">B.Tech CGPA</div>
+                </div>
+            </div>
+
+            <!-- Bottom bar: avatars + stars + marquee -->
+            <div class="about-me-bottom">
+                <div class="about-me-clients">
+                    <!-- Peer / Collaborator avatars: empty placeholder -->
+                    <div class="about-me-avatars" style="display: flex; align-items: center; gap: 6px;">
+                        <div style="width: 32px; height: 32px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center;"><i class="ri-user-line" style="font-size: 14px; color: rgba(255,255,255,0.35);"></i></div>
+                        <div style="width: 32px; height: 32px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center;"><i class="ri-user-line" style="font-size: 14px; color: rgba(255,255,255,0.35);"></i></div>
+                        <div style="width: 32px; height: 32px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center;"><i class="ri-add-line" style="font-size: 14px; color: rgba(255,255,255,0.35);"></i></div>
+                    </div>
+                    <div class="about-me-clients-info">
+                        <div class="about-me-stars">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <div class="about-me-clients-label"><strong>Production</strong> AI Architectures</div>
+                    </div>
+                </div>
+                <div class="about-marquee-wrap">
+                    <div class="about-marquee-track">
+                        <div class="about-marquee-group">
+                            <span class="about-marquee-item">Symbiosis Technologies</span>
+                            <span class="about-marquee-item">FastAPI</span>
+                            <span class="about-marquee-item">LangChain</span>
+                            <span class="about-marquee-item">ChromaDB</span>
+                            <span class="about-marquee-item">Celery &amp; Redis</span>
+                            <span class="about-marquee-item">Docker</span>
+                            <span class="about-marquee-item">TensorFlow</span>
+                        </div>
+                        <div class="about-marquee-group">
+                            <span class="about-marquee-item">Symbiosis Technologies</span>
+                            <span class="about-marquee-item">FastAPI</span>
+                            <span class="about-marquee-item">LangChain</span>
+                            <span class="about-marquee-item">ChromaDB</span>
+                            <span class="about-marquee-item">Celery &amp; Redis</span>
+                            <span class="about-marquee-item">Docker</span>
+                            <span class="about-marquee-item">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <div class="section-label"><span class="dot"></span>Testimonials</div>
+        <section id="testimonials" class="testimonials-section">
+            <div class="testimonials-heading">
+                <h2>What engineering peers<br>say <span class="muted">about my work</span></h2>
+            </div>
+
+            <div class="testimonials-cards-wrap">
+                <div class="testimonials-cards-track">
+                    <!-- Group 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">Mourya engineered our high-throughput resume parsing pipeline and AI candidate matching engine with FastAPI and Celery. His backend architecture cut our processing turnaround time by 40% and performed reliably at production scale.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Engineering Lead</span>
+                                <span class="role">Symbiosis Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">His implementation of the Self-Healing RAG pipeline with automated hallucination checks and cross-encoder reranking solved real-world retrieval brittleness. Mourya demonstrates rare depth in both LLM orchestration and clean microservice architecture.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Senior AI Architect</span>
+                                <span class="role">Generative AI Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">Mourya brings remarkable algorithmic rigor to engineering challenges—demonstrated across 330+ LeetCode problems and his deep learning CNN plant disease classifier that achieved 98.4% accuracy. Methodical, disciplined, and technically fearless.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Academic Project Supervisor</span>
+                                <span class="role">Dept. of CSE &amp; AI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Group 2 (duplicate for marquee) -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">Mourya engineered our high-throughput resume parsing pipeline and AI candidate matching engine with FastAPI and Celery. His backend architecture cut our processing turnaround time by 40% and performed reliably at production scale.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Engineering Lead</span>
+                                <span class="role">Symbiosis Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">His implementation of the Self-Healing RAG pipeline with automated hallucination checks and cross-encoder reranking solved real-world retrieval brittleness. Mourya demonstrates rare depth in both LLM orchestration and clean microservice architecture.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Senior AI Architect</span>
+                                <span class="role">Generative AI Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-top-row">
+                            <img class="quote-icon" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+                            <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        </div>
+                        <p class="testimonial-text">Mourya brings remarkable algorithmic rigor to engineering challenges—demonstrated across 330+ LeetCode problems and his deep learning CNN plant disease classifier that achieved 98.4% accuracy. Methodical, disciplined, and technically fearless.</p>
+                        <div class="testimonial-person">
+                            <div class="testimonial-avatar-empty" style="width: 36px; height: 36px; border-radius: 50%; border: 1.5px dashed rgba(255,255,255,0.22); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i class="ri-user-3-line" style="font-size: 15px; color: rgba(255,255,255,0.35);"></i></div>
+                            <div class="testimonial-person-info">
+                                <span class="name">Academic Project Supervisor</span>
+                                <span class="role">Dept. of CSE &amp; AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <div class="section-label"><span class="dot"></span>FAQ</div>
+        <section id="faq" class="faq-section">
+            <div class="faq-layout">
+                <div class="faq-left">
+                    <h2>Frequently Asked<br><span class="muted">Questions</span></h2>
+                    <p>Answers to common questions about my background, technical stack, architecture, and availability.</p>
+                    <a href="#contact" class="btn btn-slide" style="display:inline-flex;">
+                        <span class="btn-slide-inner">
+                            <span class="btn-slide-default">Contact me</span>
+                            <span class="btn-slide-hover">Contact me</span>
+                        </span>
+                        <span style="margin-left:6px;">+</span>
+                    </a>
+                </div>
+                <div class="faq-right">
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>1. What roles and opportunities are you open to?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I am actively seeking roles as an AI Backend Engineer, Generative AI Developer, or Python Backend Engineer. Open to full-time engineering positions, internships, and high-impact software projects.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>2. Where are you based and do you work remotely?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I am based in Visakhapatnam, Andhra Pradesh, India. I am fully set up for remote work and comfortably collaborate with teams across global time zones (US, Europe, APAC).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>3. How can I get in touch with you?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can email me at mouryatandasa4314@gmail.com, reach out via WhatsApp at +91 9642873929, or connect with me on LinkedIn and GitHub.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>4. What is your core technology stack?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>My core stack centers on Python and FastAPI for high-performance backend microservices, LangChain &amp; LangGraph for agentic and RAG workflows, vector databases (ChromaDB, FAISS), relational &amp; NoSQL datastores (PostgreSQL, MongoDB, Redis), async worker pipelines (Celery), and containerization with Docker. I also have deep learning experience with TensorFlow and CNNs.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>5. What is your problem-solving experience?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I have solved over 330+ Data Structures and Algorithms problems on LeetCode with active profiles on both LeetCode and Codolio, applying algorithmic optimization directly to real-world backend latency and throughput challenges.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-item-header">
+                            <span>6. How do you approach production AI system design?</span>
+                            <span class="faq-plus">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I prioritize reliability and latency: implementing hybrid retrieval (BM25 + vector search + reranking), self-healing evaluation loops to verify faithfulness and relevance, strict Pydantic contract validation, and asynchronous task offloading via Redis and Celery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote-section">
+            <img class="quote-icon-large start-quote" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+            <p class="quote-text"><strong>Great things in Engineering </strong><span class="muted">are never done by one person.</span><span></span> <br><strong> They're done by a skilled </strong><span class="muted">team building together.</span></p>
+            <span class="quote-author">~ Steve Jobs</span>
+            <img class="quote-icon-large end-quote" src="assets/home/testimonials/quote-mark.svg" alt="quote" loading="lazy">
+            <a href="mailto:mouryatandasa4314@gmail.com" class="btn btn-outline btn-slide" style="margin-top:28px;">
+                <span class="btn-slide-inner">
+                    <span class="btn-slide-default">Let's Collaborate --></span>
+                    <span class="btn-slide-hover">Let's Collaborate --></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- ===== CONTACT (new) — styles: css/contact.css, script: js/home/contact.js ===== -->
+        <section id="contact">
+            <div class="contact-card">
+                <canvas class="contact-gl" id="contactGL" aria-hidden="true"></canvas>
+
+                <div class="contact-inner">
+                    <!-- Left -->
+                    <div class="contact-intro">
+                        <div class="contact-intro-top">
+                            <span class="contact-eyebrow"><span class="dot"></span>Contact</span>
+                            <h2>Let's build something exceptional together.</h2>
+                            <p>Pick a time for a quick technical call or send a message. Opportunities, collaborations, or engineering ideas — all welcome.</p>
+                        </div>
+                        <div class="contact-details">
+                            <a class="contact-mail" href="mailto:mouryatandasa4314@gmail.com">mouryatandasa4314@gmail.com</a>
+                            <span class="contact-loc">Visakhapatnam, Andhra Pradesh, India · IST (GMT+5:30)</span>
+                            <div class="contact-socials">
+                                <a href="https://www.linkedin.com/in/mouryaaa/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                                <a href="https://github.com/mouryatandasa" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                                <a href="https://leetcode.com/u/mourya_tandasa/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+                                <a id="contactWhatsApp" href="https://wa.me/919642873929" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right -->
+                    <div class="contact-panel">
+                        <div class="contact-tabs" role="tablist" aria-label="Contact options">
+                            <button type="button" role="tab" id="contactTabBook" aria-selected="true" aria-controls="contactPaneBook">Book a call</button>
+                            <button type="button" role="tab" id="contactTabMsg" aria-selected="false" aria-controls="contactPaneMsg">Send a message</button>
+                        </div>
+
+                        <div class="contact-book" id="contactPaneBook" role="tabpanel" aria-labelledby="contactTabBook">
+                            <div class="contact-book-head">
+                                <div>
+                                    <span class="contact-book-title">30-min intro call</span>
+                                    <span class="contact-book-sub">Google Meet or Zoom · Free</span>
+                                </div>
+                                <div class="contact-month-nav">
+                                    <button type="button" id="contactPrevMonth" aria-label="Previous month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+                                    <span id="contactMonthLabel"></span>
+                                    <button type="button" id="contactNextMonth" aria-label="Next month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+                                </div>
+                            </div>
+
+                            <div class="contact-book-body">
+                                <div class="contact-cal">
+                                    <div class="contact-dow" aria-hidden="true"><span>MO</span><span>TU</span><span>WE</span><span>TH</span><span>FR</span><span>SA</span><span>SU</span></div>
+                                    <div class="contact-days" id="contactDays"></div>
+                                    <span class="contact-legend"><i></i>Available days</span>
+                                </div>
+                                <div class="contact-slots-col">
+                                    <span class="contact-day-label" id="contactDayLabel"></span>
+                                    <span class="contact-tz">Times in IST (GMT+5:30)</span>
+                                    <div class="contact-slots" id="contactSlots"></div>
+                                </div>
+                            </div>
+
+                            <a class="contact-confirm is-disabled" id="contactConfirm" href="https://calendly.com/mouryatandasa/30min" target="_blank" rel="noopener noreferrer"><span id="contactConfirmLabel">Pick a time to continue</span> <span class="arr" aria-hidden="true">→</span></a>
+                        </div>
+
+                        <form class="contact-msg" id="contactPaneMsg" role="tabpanel" aria-labelledby="contactTabMsg" hidden>
+                            <div class="contact-msg-row">
+                                <label>Name<input class="contact-inp" type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+                                <label>Email<input class="contact-inp" type="email" name="email" placeholder="you@company.com" autocomplete="email" required></label>
+                            </div>
+                            <label>What's it about?
+                                <select class="contact-inp" name="topic">
+                                    <option>AI / RAG Pipeline Project</option>
+                                    <option>Backend Microservices &amp; APIs</option>
+                                    <option>Full-Time or Internship Role</option>
+                                    <option>Consulting &amp; Collaboration</option>
+                                    <option>Just saying hi</option>
+                                </select>
+                            </label>
+                            <label>Message<textarea class="contact-inp" name="message" rows="6" placeholder="Project, timeline, budget — whatever you've got…" required></textarea></label>
+                            <!-- spam honeypot: hidden from people, bots fill it in -->
+                            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+                            <button type="submit" class="contact-send" id="contactSend">Send message →</button>
+                            <div class="contact-status" id="contactStatus" role="status" aria-live="polite" hidden></div>
+                            <span class="contact-note">Usually replies within 24 hours</span>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT (old) — kept for easy revert; uses css/home.css "Contact" rules + js/home/contact-form.js =====
+        <section id="contact">
+            <div class="section-label"><span class="dot"></span>Contact</div>
+            <form id="contact-form">
+                <div class="row-2">
+                    <input type="text" id="contact-name" placeholder="Full name" required>
+                    <input type="email" id="contact-email" placeholder="Email" required>
+                </div>
+                <input type="text" id="contact-subject" placeholder="Subject">
+                <textarea id="contact-message" placeholder="Your message" required></textarea>
+                <div class="submit-row">
+                    <a class="contact-alt-btn btn-slide" id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_933_5807)">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0008 2.3978C10.3085 2.39743 8.64627 2.84441 7.18245 3.69346C5.71864 4.54251 4.50529 5.76344 3.66538 7.23252C2.82547 8.7016 2.38885 10.3666 2.39978 12.0588C2.4107 13.751 2.86878 15.4102 3.72759 16.8683L4.41032 17.7299L3.574 20.5604L6.35772 19.7829L6.81248 20.0744C8.06747 20.8802 9.49295 21.3824 10.9759 21.5412C12.4587 21.7001 13.9583 21.5113 15.3555 20.9897C16.7527 20.4681 18.0091 19.6282 19.0252 18.5364C20.0412 17.4447 20.7889 16.1312 21.2089 14.7002C21.6289 13.2692 21.7097 11.76 21.4449 10.2923C21.1801 8.82464 20.5769 7.43885 19.6832 6.24488C18.7896 5.0509 17.63 4.08158 16.2964 3.41381C14.9629 2.74603 13.4921 2.39817 12.0008 2.3978ZM0.00196421 11.9968C0.00196421 5.36991 5.37382 -0.00195312 12.0008 -0.00195312C18.6277 -0.00195312 23.9995 5.36991 23.9995 11.9968C23.9995 18.6238 18.6277 23.9956 12.0008 23.9956C9.88692 23.9986 7.81011 23.4409 5.98216 22.3794L0.0451599 24.0376L1.75619 18.2434L1.74899 18.235L1.70939 18.169C0.589342 16.3053 -0.000996689 14.1712 0.00196421 11.9968Z" fill="white"/>
+                                <path d="M17.6814 13.7864C17.6358 13.7648 15.8851 12.9032 15.5744 12.7905C15.4447 12.7368 15.3066 12.7064 15.1664 12.7005C14.9312 12.7005 14.7321 12.8181 14.5785 13.0496C14.4033 13.31 13.8741 13.9279 13.711 14.1127C13.6894 14.1367 13.6606 14.1667 13.6426 14.1667C13.627 14.1667 13.3558 14.0551 13.2742 14.0191C11.3976 13.2032 9.97334 11.2438 9.77776 10.9127C9.75016 10.8647 9.74896 10.8443 9.74896 10.8443C9.75496 10.8191 9.81855 10.7555 9.85095 10.7231C9.94694 10.6283 10.0501 10.5047 10.1497 10.3835L10.2901 10.2155C10.4353 10.0475 10.5001 9.91555 10.5745 9.76557L10.6141 9.68637C10.6734 9.56624 10.7023 9.43334 10.6981 9.29941C10.6939 9.16548 10.6568 9.03464 10.5901 8.91845C10.5493 8.83566 9.81015 7.05264 9.73216 6.86546C9.54258 6.4131 9.29301 6.20312 8.94624 6.20312C8.91384 6.20312 8.94624 6.20313 8.81186 6.20912C8.64747 6.21512 7.75236 6.33391 7.3564 6.58229C6.93644 6.84626 6.22852 7.69097 6.22852 9.17403C6.22852 10.5083 7.07443 11.7682 7.43799 12.2469L7.48719 12.3189C8.88025 14.3527 10.6165 15.8598 12.3755 16.5629C14.0697 17.2396 14.8724 17.3188 15.3284 17.3188C15.5204 17.3188 15.674 17.3032 15.8083 17.29L15.8947 17.2816C16.4803 17.23 17.7666 16.5629 18.0593 15.7506C18.2897 15.1098 18.3509 14.4103 18.1973 14.1559C18.0917 13.9831 17.9105 13.8967 17.6814 13.7864Z" fill="white"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_933_5807">
+                                    <rect width="24" height="24" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                        <span class="btn-slide-inner">
+                            <span class="btn-slide-default">WhatsApp</span>
+                            <span class="btn-slide-hover">WhatsApp</span>
+                        </span>
+                    </a>
+                    <button type="submit" class="btn btn-slide" id="contact-submit">
+                        <span class="btn-slide-inner">
+                            <span class="btn-slide-default">Send Message</span>
+                            <span class="btn-slide-hover">Send Message</span>
+                        </span>
+                    </button>
+                </div>
+                <div class="contact-success" id="contact-success">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    Your email client has opened with your message. Hit send to reach me!
+                </div>
+            </form>
+
+
+        </section>
+        ===== END CONTACT (old) ===== -->
+
+        <!-- ===== GALLERY CAROUSEL ===== -->
+        <section id="gallery-carousel" class="carousel-section">
+            <div class="carousel-title services-heading">Random <span class="muted">Pictures</span></div>
+
+            <div class="carousel-perspective">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- cards injected by JS -->
+                </div>
+            </div>
+        </section>
+        <!-- ===== END CAROUSEL ===== -->
+
+    </div>
+</main>
+
+<footer id="app-footer" class="app-footer"></footer>
+
+<script src="js/shared/layout.js"></script>
+<script src="js/home/nav.js"></script>
+<script src="js/home/testimonials-drag.js"></script>
+<script src="js/home/faq.js"></script>
+<!-- CONTACT (old): <script src="js/home/contact-form.js"></script> -->
+<script src="js/home/contact.js"></script> <!-- CONTACT (new) -->
+
+
+<script src="js/home/hash-scroll.js"></script>
+<!-- GSAP + SplitType CDN -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+<script>gsap.registerPlugin(ScrollTrigger);</script>
+
+<script src="js/home/hero-heading.js"></script>
+<script src="js/shared/slide-buttons.js"></script>
+<script src="js/home/experience-cards.js"></script>
+<script src="js/home/process-cards.js"></script>
+<script src="js/home/section-headings.js"></script>
+<script src="js/home/why-choose-me.js"></script>
+<!-- Vast Knowledge physics pills — delete these 2 lines to revert to the static image -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="js/home/vast-pills.js"></script>
+<script src="js/home/tools-subtext.js"></script>
+<script src="js/home/about-me-bio.js"></script>
+<script src="js/home/testimonials-reveal.js"></script>
+<script src="js/home/about-me-counters.js"></script>
+<script src="js/shared/footer-reveal.js"></script>
+<script src="js/home/collaboration-images.js"></script>
+<script src="js/home/quote.js"></script>
+
+<script src="js/home/project-card-images.js"></script>
+
+<!-- ===== GALLERY CAROUSEL ===== -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Draggable.min.js"></script>
+<script src="js/home/gallery-carousel.js"></script>
+<script src="js/home/polaroids.js"></script>
+<script src="js/home/switch-3d.js"></script> <!-- 3D intro switch — remove this line to go back to switch.webp -->
+<script src="js/home/gradient-pill.js"></script> <!-- live gradient pill — remove this line to go back to gradient-bg.webp -->
+<script src="js/home/project-filter.js"></script>
+<script src="js/home/tools-icons.js"></script>
+
+<script src="js/home/cursor.js"></script>
+<!-- ===== END CAROUSEL ===== -->
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg width="360" height="360" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141724"/>
+      <stop offset="0.5" stop-color="#1E2337"/>
+      <stop offset="1" stop-color="#0F111A"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="60" y1="60" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6CC7F4"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="100" y1="100" x2="260" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="360" rx="180" fill="url(#bg)"/>
+  <circle cx="180" cy="180" r="150" stroke="url(#glow)" stroke-width="4" stroke-dasharray="12 8" opacity="0.6"/>
+  <path d="M110 240V130L180 200L250 130V240" stroke="url(#letter)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="110" cy="130" r="10" fill="#6CC7F4"/>
+  <circle cx="250" cy="130" r="10" fill="#8B5CF6"/>
+  <circle cx="180" cy="200" r="10" fill="#F7B059"/>
+</svg>

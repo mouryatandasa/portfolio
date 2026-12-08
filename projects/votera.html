@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../assets/shared/me.jpeg" type="image/jpeg">
+    <title>Votera — AI Election Guide — Mourya Tandasa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/project.css">
+    <style>
+        .container {
+            width: min(1080px, 94vw);
+            margin: 0 auto;
+        }
+        .header-row-1 {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 32px;
+            align-items: start;
+            margin-top: 40px;
+            margin-bottom: 28px;
+        }
+        .arch-card {
+            background: #161616;
+            border: 1px solid #2a2a2a;
+            border-radius: 14px;
+            padding: 32px;
+            color: #d8d8d8;
+            margin: 24px 0;
+        }
+        .arch-card h3 {
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+        .arch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .arch-item {
+            background: #202020;
+            border: 1px solid #333333;
+            border-radius: 10px;
+            padding: 18px;
+        }
+        .arch-item h4 {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .arch-item p {
+            color: #a0a0a0;
+            font-size: 0.88rem;
+            line-height: 1.5;
+            margin: 0;
+        }
+        .overview-body p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #3a3a3a;
+            margin-bottom: 16px;
+        }
+        .project-hero-media {
+            margin: 36px 0 44px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0f141a;
+            border: 1px solid #222d3d;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-hero-media img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px 16px 0 0;
+        }
+        .project-hero-media:hover {
+            box-shadow: 0 20px 50px rgba(37, 99, 235, 0.2);
+        }
+        .hero-media-caption {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 22px;
+            background: #111720;
+            border-top: 1px solid #1c2636;
+            font-size: 0.86rem;
+            color: #94a3b8;
+        }
+        .hero-media-caption .caption-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #f1f5f9;
+            font-weight: 500;
+        }
+        .hero-media-caption .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #2563eb;
+            box-shadow: 0 0 8px #2563eb;
+        }
+        .hero-media-caption .caption-meta {
+            color: #64748b;
+            font-family: monospace;
+            font-size: 0.82rem;
+        }
+        @media (max-width: 640px) {
+            .header-row-1 {
+                grid-template-columns: 1fr;
+            }
+            .hero-media-caption {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container">
+    <div class="project-topbar">
+        <div class="topbar-left">
+            <div class="circle" aria-hidden="false" role="button" tabindex="0" title="Back" onclick="location.href='../projects.html'">
+                <i class="ri-arrow-left-line arrow" aria-hidden="true"></i>
+            </div>
+            <a href="../projects.html" class="project-text">All Projects</a>
+        </div>
+        <div class="top-right-actions">
+            <a class="top-tag" href="https://github.com/mouryatandasa" target="_blank" rel="noopener noreferrer">
+                <i class="ri-github-fill"></i> GitHub Profile
+            </a>
+            <a class="top-tag" href="https://www.linkedin.com/in/mouryaaa/" target="_blank" rel="noopener noreferrer">
+                <i class="ri-linkedin-fill"></i> Connect on LinkedIn
+            </a>
+        </div>
+    </div>
+
+    <!-- Row 1: Title & Tags -->
+    <div class="header-row-1">
+        <div class="header-title">Votera:<br>AI-Powered Election Guide &amp; Civic Intelligence Platform</div>
+        <div class="header-tags">
+            <span>React 19</span>
+            <span>FastAPI</span>
+            <span>Gemini AI</span>
+            <span>Civic RAG</span>
+            <span>SQLAlchemy</span>
+            <span>JWT Auth</span>
+            <span>TanStack Router</span>
+            <span>Tailwind CSS</span>
+        </div>
+    </div>
+
+    <!-- Project Meta Bar -->
+    <div class="proj-meta-card">
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Domain</div>
+            <div class="proj-meta-value">Civic Tech &amp; AI Election Intelligence</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Client Frontend</div>
+            <div class="proj-meta-value">React 19 + Vite + TanStack Router</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Backend REST API</div>
+            <div class="proj-meta-value">FastAPI + Async SQLAlchemy 2.0</div>
+        </div>
+        <div class="proj-meta-col">
+            <div class="proj-meta-label">Security &amp; AI</div>
+            <div class="proj-meta-value">HS256 JWT + Google Gemini RAG</div>
+        </div>
+    </div>
+
+    <!-- Hero Preview Screenshot Section -->
+    <div class="project-hero-media">
+        <img src="../assets/projects/votera/hero-preview.jpg" alt="Votera Landing Page Live Screenshot" loading="eager" width="1024" height="512">
+        <div class="hero-media-caption">
+            <span class="caption-tag"><span class="dot"></span> Live Civic Platform Interface</span>
+            <span class="caption-meta">FastAPI • React 19 • Gemini RAG • SQLite/PostgreSQL</span>
+        </div>
+    </div>
+
+    <!-- Architectural Overview -->
+    <div class="overview-indent" style="margin-top: 36px;">
+        <h2 class="overview-title">Mission &amp; Engineering Overview</h2>
+        <div class="overview-body">
+            <p>
+                Navigating democratic elections is often complicated by dense regulatory jargon, fragmented registration guidelines, and difficulty verifying candidate credentials.
+            </p>
+            <p>
+                <strong>Votera</strong> is a production-grade civic education and election intelligence platform designed to empower over 900 million citizens. Built with a modern <strong>React 19</strong> frontend and an asynchronous <strong>FastAPI</strong> backend, Votera consolidates voter registration guides (Form 6/7/8), polling locator info, live constituency results tracking, and an intelligent <strong>Gemini-grounded civic assistant</strong> into a unified, accessible experience.
+            </p>
+        </div>
+
+        <div class="arch-card">
+            <h3>Key Architectural Innovations</h3>
+            <div class="arch-grid">
+                <div class="arch-item">
+                    <h4>Grounded AI &amp; Civic RAG</h4>
+                    <p>Combines Google Gemini 1.5 with an embedded election knowledge base for non-partisan, verified guidance on voter rights, EVM/VVPAT verification, and polling station hours (7 AM - 6 PM).</p>
+                </div>
+                <div class="arch-item">
+                    <h4>Real-Time Results Tallying</h4>
+                    <p>Live election result calculations computing dynamic majority thresholds, regional seat breakdowns, and candidate leads directly from indexed database records.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>True JWT Authentication</h4>
+                    <p>Stateless HS256 JWT Bearer token generation with bcrypt password hashing, protecting authenticated user profiles and civic achievement tracking.</p>
+                </div>
+                <div class="arch-item">
+                    <h4>Admin Management Suite</h4>
+                    <p>Interactive administrative dashboard providing real-time platform health telemetry, managed election CRUD capabilities, and user activity logging.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="overview-title" style="margin-top: 36px;">Full Feature Ecosystem</h2>
+        <div class="overview-body">
+            <p>
+                • <strong>Interactive Civic Modules</strong>: Includes a 4-step registration guide, an election timeline tracker, a 5-question voter literacy quiz, and instant polling booth lookup.
+            </p>
+            <p>
+                • <strong>Dual-Database Architecture</strong>: Seamlessly runs on lightweight asynchronous SQLite for local operation and transitions to scalable PostgreSQL in production containers.
+            </p>
+            <p>
+                • <strong>Responsive Glassmorphic UI</strong>: Designed with Tailwind CSS and TanStack Router, providing fluid navigation, frosted-glass modals, and high-contrast accessibility.
+            </p>
+        </div>
+    </div>
+
+    <nav id="project-nav" data-slug="votera"></nav>
+</main>
+<footer id="app-footer" class="app-footer"></footer>
+<script src="../js/shared/layout.js"></script>
+<script src="../js/shared/project-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="../js/shared/slide-buttons.js"></script>
+<script src="../js/shared/footer-reveal.js"></script>
+<script src="../js/project.js"></script>
+</body>
+</html>

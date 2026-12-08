@@ -1,0 +1,9 @@
+<svg width="1109" height="233" viewBox="0 0 1109 233" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="50%" y="180" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="210" letter-spacing="10" fill="url(#paint_mourya)">MOURYA</text>
+  <defs>
+    <linearGradient id="paint_mourya" x1="554" y1="20" x2="554" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5E5E5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#E5E5E5" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+</svg>
