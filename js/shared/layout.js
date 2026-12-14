@@ -96,7 +96,7 @@
                 <div class="footer-socials">
                     <a href="https://www.linkedin.com/in/mouryaaa/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer" style="width:28px; height: 28px" class="footer-social"><img src="${base}assets/shared/footer/linkedin.svg" alt="LinkedIn" /></a>
                     <a href="https://github.com/mouryatandasa" aria-label="GitHub" target="_blank" rel="noopener noreferrer" style="width:25px; height: 25px; text-decoration:none;" class="footer-social"><i class="ri-github-fill" style="font-size:25px; color:#2f2f2f;"></i></a>
-                    <a href="https://leetcode.com/u/mourya_tandasa/" aria-label="LeetCode" target="_blank" rel="noopener noreferrer" style="width:25px; height: 25px; text-decoration:none;" class="footer-social" title="LeetCode"><i class="ri-code-box-line" style="font-size:25px; color:#2f2f2f;"></i></a>
+                    <a href="https://leetcode.com/u/thanos_2411" aria-label="LeetCode" target="_blank" rel="noopener noreferrer" style="width:25px; height: 25px; text-decoration:none;" class="footer-social" title="LeetCode"><i class="ri-code-box-line" style="font-size:25px; color:#2f2f2f;"></i></a>
                     <a href="https://codolio.com/profile/mourya_tandasa" aria-label="Codolio" target="_blank" rel="noopener noreferrer" style="width:25px; height: 25px; text-decoration:none;" class="footer-social" title="Codolio"><i class="ri-terminal-box-line" style="font-size:25px; color:#2f2f2f;"></i></a>
                 </div>
             </div>
